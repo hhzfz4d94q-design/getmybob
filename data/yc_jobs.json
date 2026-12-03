@@ -1,25 +1,43 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-01T22:08:26.270924+00:00",
+    "scrapedAt": "2026-12-03T03:21:06.934253+00:00",
     "count": 29,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
     {
-      "id": "https://www.workatastartup.com/jobs/95530",
-      "title": "Instawork",
-      "company": "A flexible work app that connects businesses with hourly workers.",
-      "url": "https://www.workatastartup.com/jobs/95530",
-      "location": "Senior Software Engineer - E3 - Instawork Robotics",
+      "id": "https://www.workatastartup.com/jobs/30657",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/30657",
+      "location": "Full Stack Software Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/107099",
+      "id": "https://www.workatastartup.com/jobs/13302",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/13302",
+      "location": "Software Engineer - Backend",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/95532",
       "title": "Instawork",
       "company": "A flexible work app that connects businesses with hourly workers.",
-      "url": "https://www.workatastartup.com/jobs/107099",
-      "location": "Senior Mechanical Engineer - Robotics Hardware",
+      "url": "https://www.workatastartup.com/jobs/95532",
+      "location": "Senior Software Engineer - E4 - Instawork Robotics",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/124788",
+      "title": "Instawork",
+      "company": "A flexible work app that connects businesses with hourly workers.",
+      "url": "https://www.workatastartup.com/jobs/124788",
+      "location": "Staff Software Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -44,7 +62,7 @@
     {
       "id": "https://www.workatastartup.com/jobs/111785",
       "title": "Volaren",
-      "company": "Your personal AI portfolio manager",
+      "company": "Personal agent for retail investors",
       "url": "https://www.workatastartup.com/jobs/111785",
       "location": "Software Engineer",
       "posted_at": "",
@@ -87,11 +105,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123106",
+      "id": "https://www.workatastartup.com/jobs/123108",
       "title": "Neuromorphic",
       "company": "Building robots to automate wetlabs",
-      "url": "https://www.workatastartup.com/jobs/123106",
-      "location": "Robotics Learning Intern",
+      "url": "https://www.workatastartup.com/jobs/123108",
+      "location": "Robotics Hardware Engineer (Member of Technical Staff) - San Francisco",
       "posted_at": "",
       "description": ""
     },
@@ -114,29 +132,20 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/106940",
+      "title": "Rational",
+      "company": "First Zero-human Accounting Firm",
+      "url": "https://www.workatastartup.com/jobs/106940",
+      "location": "Forward-Deployed Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/106942",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
       "url": "https://www.workatastartup.com/jobs/106942",
       "location": "Software Engineering Intern",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/106941",
-      "title": "Rational",
-      "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106941",
-      "location": "Machine Learning Researcher",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/120992",
-      "title": "Aktoria Robotics",
-      "company": "Human as API for robots",
-      "url": "https://www.workatastartup.com/jobs/120992",
-      "location": "Founding Engineer, Founder's Office",
       "posted_at": "",
       "description": ""
     },
@@ -150,20 +159,29 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/99220",
-      "title": "Ooak Data",
-      "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/99220",
-      "location": "Software Engineer Senior",
+      "id": "https://www.workatastartup.com/jobs/118748",
+      "title": "Aktoria Robotics",
+      "company": "Human as API for robots",
+      "url": "https://www.workatastartup.com/jobs/118748",
+      "location": "Robotics Field Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123830",
+      "id": "https://www.workatastartup.com/jobs/112051",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/123830",
-      "location": "Senior DevOps Engineer",
+      "url": "https://www.workatastartup.com/jobs/112051",
+      "location": "Head of Engineering",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/120399",
+      "title": "Ooak Data",
+      "company": "We turn company data into training data",
+      "url": "https://www.workatastartup.com/jobs/120399",
+      "location": "Lead ML Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -191,6 +209,24 @@
       "company": "Phone Numbers for AI Agents",
       "url": "https://www.workatastartup.com/jobs/98603",
       "location": "Founding Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/100471",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100471",
+      "location": "Staff Software Engineer, Agent Systems and Product Quality",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/100469",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100469",
+      "location": "Senior Software Engineer, Agent Infrastructure and Reliability",
       "posted_at": "",
       "description": ""
     },
@@ -227,42 +263,6 @@
       "company": "AI For Quantitative Finance",
       "url": "https://www.workatastartup.com/jobs/123434",
       "location": "AI Researcher",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/116542",
-      "title": "Limrun",
-      "company": "Extend cloud sandboxes with iOS, Android and more",
-      "url": "https://www.workatastartup.com/jobs/116542",
-      "location": "Developer Relations Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/110499",
-      "title": "Limrun",
-      "company": "Extend cloud sandboxes with iOS, Android and more",
-      "url": "https://www.workatastartup.com/jobs/110499",
-      "location": "Founding Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/98127",
-      "title": "Rudus",
-      "company": "AI Takeoffs for Concrete",
-      "url": "https://www.workatastartup.com/jobs/98127",
-      "location": "Founding Research Scientist, Computer Vision (PhD)",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/98126",
-      "title": "Rudus",
-      "company": "AI Takeoffs for Concrete",
-      "url": "https://www.workatastartup.com/jobs/98126",
-      "location": "Forward Deployed Engineer",
       "posted_at": "",
       "description": ""
     }
