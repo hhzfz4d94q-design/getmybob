@@ -1,19 +1,10 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-04T04:55:43.065151+00:00",
+    "scrapedAt": "2026-12-05T12:50:10.909802+00:00",
     "count": 29,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
-    {
-      "id": "https://www.workatastartup.com/jobs/30657",
-      "title": "Mason",
-      "company": "Mason is the fastest way to take smart devices from idea to end user",
-      "url": "https://www.workatastartup.com/jobs/30657",
-      "location": "Full Stack Software Engineer",
-      "posted_at": "",
-      "description": ""
-    },
     {
       "id": "https://www.workatastartup.com/jobs/13302",
       "title": "Mason",
@@ -24,11 +15,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/107099",
-      "title": "Instawork",
-      "company": "A flexible work app that connects businesses with hourly workers.",
-      "url": "https://www.workatastartup.com/jobs/107099",
-      "location": "Senior Mechanical Engineer - Robotics Hardware",
+      "id": "https://www.workatastartup.com/jobs/30657",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/30657",
+      "location": "Full Stack Software Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -38,6 +29,15 @@
       "company": "A flexible work app that connects businesses with hourly workers.",
       "url": "https://www.workatastartup.com/jobs/69058",
       "location": "Staff Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/95531",
+      "title": "Instawork",
+      "company": "A flexible work app that connects businesses with hourly workers.",
+      "url": "https://www.workatastartup.com/jobs/95531",
+      "location": "Staff Software Engineer - Instawork Robotics",
       "posted_at": "",
       "description": ""
     },
@@ -87,15 +87,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123905",
-      "title": "ProvenMetal",
-      "company": "AI-native electronics manufacturing for the American industrial base",
-      "url": "https://www.workatastartup.com/jobs/123905",
-      "location": "Head of Manufacturing",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/123906",
       "title": "ProvenMetal",
       "company": "AI-native electronics manufacturing for the American industrial base",
@@ -105,11 +96,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123106",
+      "id": "https://www.workatastartup.com/jobs/123905",
+      "title": "ProvenMetal",
+      "company": "AI-native electronics manufacturing for the American industrial base",
+      "url": "https://www.workatastartup.com/jobs/123905",
+      "location": "Head of Manufacturing",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/123107",
       "title": "Neuromorphic",
       "company": "Building robots to automate wetlabs",
-      "url": "https://www.workatastartup.com/jobs/123106",
-      "location": "Robotics Learning Intern",
+      "url": "https://www.workatastartup.com/jobs/123107",
+      "location": "Robotics Software Engineer (Member of Technical Staff) - San Francisco",
       "posted_at": "",
       "description": ""
     },
@@ -132,29 +132,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106941",
+      "id": "https://www.workatastartup.com/jobs/106940",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106941",
-      "location": "Machine Learning Researcher",
+      "url": "https://www.workatastartup.com/jobs/106940",
+      "location": "Forward-Deployed Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106944",
+      "id": "https://www.workatastartup.com/jobs/106942",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106944",
-      "location": "Applied AI",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/118748",
-      "title": "Aktoria Robotics",
-      "company": "Human as API for robots",
-      "url": "https://www.workatastartup.com/jobs/118748",
-      "location": "Robotics Field Engineer",
+      "url": "https://www.workatastartup.com/jobs/106942",
+      "location": "Software Engineering Intern",
       "posted_at": "",
       "description": ""
     },
@@ -168,11 +159,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/99221",
+      "id": "https://www.workatastartup.com/jobs/118748",
+      "title": "Aktoria Robotics",
+      "company": "Human as API for robots",
+      "url": "https://www.workatastartup.com/jobs/118748",
+      "location": "Robotics Field Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/99220",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/99221",
-      "location": "Data engineer senior",
+      "url": "https://www.workatastartup.com/jobs/99220",
+      "location": "Software Engineer Senior",
       "posted_at": "",
       "description": ""
     },
@@ -213,11 +213,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/100469",
+      "id": "https://www.workatastartup.com/jobs/100471",
       "title": "CharacterQuilt",
       "company": "Computer use agents to deploy enterprise marketing campaigns",
-      "url": "https://www.workatastartup.com/jobs/100469",
-      "location": "Senior Software Engineer, Agent Infrastructure and Reliability",
+      "url": "https://www.workatastartup.com/jobs/100471",
+      "location": "Staff Software Engineer, Agent Systems and Product Quality",
       "posted_at": "",
       "description": ""
     },
@@ -231,20 +231,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120475",
-      "title": "Armature",
-      "company": "We get your product picked by coding agents.",
-      "url": "https://www.workatastartup.com/jobs/120475",
-      "location": "Founding Engineer, Applied AI Research",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/120474",
       "title": "Armature",
       "company": "We get your product picked by coding agents.",
       "url": "https://www.workatastartup.com/jobs/120474",
       "location": "Founding Engineer, Product",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/120475",
+      "title": "Armature",
+      "company": "We get your product picked by coding agents.",
+      "url": "https://www.workatastartup.com/jobs/120475",
+      "location": "Founding Engineer, Applied AI Research",
       "posted_at": "",
       "description": ""
     },
