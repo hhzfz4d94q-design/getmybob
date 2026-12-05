@@ -2,7 +2,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] veeva-systems             ← Veeva Systems
   ✗ DEAD [greenhouse] definitivehealthcare      ← Definitive Healthcare
   ✗ DEAD [greenhouse] teladoc-health            ← Teladoc Health
-  ✗ DEAD [greenhouse] hims-hers                 ← Hims & Hers Health
+  ✗ DEAD [greenhouse] hims                      ← Hims & Hers Health
   ✗ DEAD [greenhouse] hingehealth               ← Hinge Health
   ✗ DEAD [greenhouse] lyrahealth                ← Lyra Health
   ✗ DEAD [ashby     ] cedar                     ← Cedar
@@ -44,8 +44,8 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] ancestry                  ← Ancestry
   ✗ DEAD [lever     ] om1                       ← OM1
   ✗ DEAD [greenhouse] goodrx                    ← GoodRx
-  ✗ DEAD [greenhouse] altopharmacy              ← Alto Pharmacy
-  ✗ DEAD [greenhouse] capsulepharmacy           ← Capsule
+  ✗ DEAD [greenhouse] alto                      ← Alto Pharmacy
+  ✗ DEAD [greenhouse] capsule                   ← Capsule
   ✗ DEAD [greenhouse] truepill                  ← Truepill
   ✗ DEAD [ashby     ] honeybeehealth            ← Honeybee Health
   ✗ DEAD [greenhouse] drfirst                   ← DrFirst
@@ -74,29 +74,29 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] decent                    ← Decent
   ✗ DEAD [greenhouse] centivo                   ← Centivo
   ✗ DEAD [ashby     ] cityblock                 ← Cityblock Health
-  ✗ DEAD [lever     ] carbonhealth              ← Carbon Health
+  ✗ DEAD [greenhouse] carbonhealth              ← Carbon Health
   ✗ DEAD [greenhouse] priviahealth              ← Privia Health
   ✗ DEAD [lever     ] wayspring                 ← Wayspring
   ✗ DEAD [greenhouse] lyric                     ← Lyric (formerly ClaimsXten)
   ✗ DEAD [greenhouse] healthedge                ← HealthEdge
   ✗ DEAD [lever     ] vatica                    ← Vatica Health
   ✗ DEAD [greenhouse] datavant                  ← Datavant
-  ✗ DEAD [ashby     ] particlehealth            ← Particle Health
+  ✗ DEAD [ashby     ] particle                  ← Particle Health
   ✗ DEAD [greenhouse] aetion                    ← Aetion
   ✗ DEAD [greenhouse] apixio                    ← Apixio
   ✗ DEAD [greenhouse] cleardata                 ← ClearDATA
   ...progress: 150/443 valid=46 dead=84 skipped=20
-  ✗ DEAD [ashby     ] hippocraticai             ← Hippocratic AI
+  ✗ DEAD [ashby     ] hippocratic               ← Hippocratic AI
   ✗ DEAD [lever     ] forgehealth               ← Forge Health
   ✗ DEAD [greenhouse] wellth                    ← Wellth
-  ✗ DEAD [ashby     ] sparkadvisors             ← Spark Advisors
-  ✗ DEAD [greenhouse] himshers                  ← Hims & Hers
+  ✗ DEAD [ashby     ] spark                     ← Spark Advisors
+  ✗ DEAD [greenhouse] hims                      ← Hims & Hers
   ✗ DEAD [greenhouse] oakstreethealth           ← Oak Street Health
   ✗ DEAD [greenhouse] vivantehealth             ← Vivante Health
   ✗ DEAD [lever     ] curanahealth              ← Curana Health
   ✗ DEAD [greenhouse] guardanthealth            ← Guardant Health
   ✗ DEAD [greenhouse] medable                   ← Medable
-  ✗ DEAD [greenhouse] trinetx                   ← TriNetX
+  ✗ DEAD [greenhouse] trinetxinc                ← TriNetX
   ✗ DEAD [greenhouse] brighthealth              ← Bright Health
   ✗ DEAD [greenhouse] landmarkhealth            ← Landmark Health
   ✗ DEAD [greenhouse] agilonhealth              ← Agilon Health
@@ -167,7 +167,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] cleerly                   ← Cleerly
   ✗ DEAD [greenhouse] ascendanalytics           ← Ascend Analytics
   ✗ DEAD [lever     ] velocityclinical          ← Velocity Clinical Research
-  ✗ DEAD [greenhouse] wcgclinical               ← WCG Clinical
+  ✗ DEAD [greenhouse] wcg                       ← WCG Clinical
   ✗ DEAD [greenhouse] byteme                    ← Byte
   ✗ DEAD [greenhouse] progyny                   ← Progyny
   ✗ DEAD [ashby     ] kindbody                  ← Kindbody
@@ -209,7 +209,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] somatusinc                ← Somatus
   ✗ DEAD [ashby     ] clinicalresearch.io       ← Clinical Research IO
   ✗ DEAD [greenhouse] dentalintelligence        ← Dental Intelligence
-  ✗ DEAD [greenhouse] overjet                   ← Overjet
+  ✗ DEAD [greenhouse] overjetai                 ← Overjet
   ✗ DEAD [greenhouse] meetdandy                 ← Dandy
   ✗ DEAD [greenhouse] tend                      ← Tend Health
   ✗ DEAD [ashby     ] dentiai                   ← Denti.AI
@@ -224,7 +224,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] dadi                      ← Dadi
   ✗ DEAD [greenhouse] confidant                 ← Confidant Health
   ✗ DEAD [ashby     ] kiphealth                 ← Kip Health
-  ✗ DEAD [greenhouse] rulahealth                ← Rula Health
+  ✗ DEAD [greenhouse] rula                      ← Rula Health
   ✗ DEAD [greenhouse] careacademy               ← CareAcademy
   ✗ DEAD [lever     ] careyaya                  ← CareYaya
   ✗ DEAD [lever     ] kindlycare                ← Kindly Care
@@ -234,7 +234,7 @@ Probing 443 healthtech entries against ATS APIs...
   ...progress: 350/443 valid=104 dead=226 skipped=20
   ✗ DEAD [lever     ] scriptdrop                ← ScriptDrop
   ✗ DEAD [ashby     ] lynxhealth                ← Lynx Health
-  ✗ DEAD [greenhouse] ribbon                    ← Ribbon Health
+  ✗ DEAD [greenhouse] ribbonhealth              ← Ribbon Health
   ✗ DEAD [greenhouse] smilecdr                  ← Smile CDR
   ✗ DEAD [lever     ] apostrophe                ← Apostrophe
   ✗ DEAD [lever     ] manual                    ← Manual
@@ -248,18 +248,18 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] artera                    ← Artera
   ✗ DEAD [greenhouse] healthgrades              ← Healthgrades
   ✗ DEAD [ashby     ] clearstep                 ← Clearstep
-  ✗ DEAD [greenhouse] buoy                      ← Buoy Health
+  ✗ DEAD [greenhouse] buoyhealth                ← Buoy Health
   ✗ DEAD [ashby     ] fireflyhealth             ← Firefly Health
-  ✗ DEAD [greenhouse] accelpartners             ← Accel
+  ✗ DEAD [greenhouse] accel                     ← Accel
   ✗ DEAD [ashby     ] healthie                  ← Healthie
-  ✗ DEAD [greenhouse] crossoverhealth           ← Crossover Health
-  ✗ DEAD [ashby     ] pomelo                    ← Pomelo Care
-  ✗ DEAD [greenhouse] nocdhealth                ← NOCD
+  ✗ DEAD [greenhouse] crossover                 ← Crossover Health
+  ✗ DEAD [ashby     ] pomelocare                ← Pomelo Care
+  ✗ DEAD [greenhouse] nocd                      ← NOCD
   ✗ DEAD [greenhouse] talkiatry                 ← Talkiatry
   ✗ DEAD [greenhouse] simplepractice            ← SimplePractice
   ✗ DEAD [ashby     ] flexpa                    ← Flexpa
-  ✗ DEAD [ashby     ] navina                    ← Navina
-  ✗ DEAD [ashby     ] videahealth               ← VideaHealth
+  ✗ DEAD [ashby     ] navinaai                  ← Navina
+  ✗ DEAD [ashby     ] videa                     ← VideaHealth
   ✗ DEAD [greenhouse] leantaas                  ← LeanTaaS
   ...progress: 400/443 valid=125 dead=255 skipped=20
   ✗ DEAD [greenhouse] laudio                    ← Laudio
@@ -267,15 +267,15 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] lanterncare               ← Lantern Care
   ✗ DEAD [greenhouse] machinify                 ← Machinify
   ✗ DEAD [greenhouse] benchling                 ← Benchling
-  ✗ DEAD [greenhouse] h1                        ← H1
+  ✗ DEAD [greenhouse] h1insights                ← H1
   ✗ DEAD [greenhouse] vytalizehealth            ← Vytalize Health
   ✗ DEAD [greenhouse] monogramhealth            ← Monogram Health
   ✗ DEAD [greenhouse] marathonhealth            ← Marathon Health
-  ✗ DEAD [ashby     ] cadence                   ← Cadence
+  ✗ DEAD [ashby     ] cadenceofa                ← Cadence
   ✗ DEAD [greenhouse] optimizehealth            ← Optimize Health
   ✗ DEAD [ashby     ] payzen                    ← PayZen
-  ✗ DEAD [ashby     ] mochi                     ← Mochi Health
-  ✗ DEAD [ashby     ] nym                       ← Nym Health
+  ✗ DEAD [ashby     ] mochihealth               ← Mochi Health
+  ✗ DEAD [ashby     ] nymhealth                 ← Nym Health
   ✗ DEAD [greenhouse] verato                    ← Verato
   ✗ DEAD [ashby     ] powerschool               ← Power
   ✗ DEAD [greenhouse] springbuk                 ← Springbuk
@@ -290,37 +290,20 @@ Probing 443 healthtech entries against ATS APIs...
 Probe done — valid:143 dead:279 skipped:21
 
 Asking Claude for correct slugs for 279 dead entries...
-  batch 1/7: 40 fixes
-  batch 2/7: 40 fixes
-  batch 3/7: 40 fixes
-  batch 4/7: 40 fixes
-  batch 5/7: 40 fixes
-  batch 6/7: 40 fixes
-  batch 7/7: 39 fixes
-Claude returned 279 fix entries total
-  ↻ Hims & Hers Health: greenhouse/hims-hers → greenhouse/hims
-  ↻ Alto Pharmacy: greenhouse/altopharmacy → greenhouse/alto
-  ↻ Capsule: greenhouse/capsulepharmacy → greenhouse/capsule
-  ↻ Carbon Health: lever/carbonhealth → greenhouse/carbonhealth
-  ↻ Particle Health: ashby/particlehealth → ashby/particle
-  ↻ Hippocratic AI: ashby/hippocraticai → ashby/hippocratic
-  ↻ Spark Advisors: ashby/sparkadvisors → ashby/spark
-  ↻ Hims & Hers: greenhouse/himshers → greenhouse/hims
-  ↻ TriNetX: greenhouse/trinetx → greenhouse/trinetxinc
-  ↻ WCG Clinical: greenhouse/wcgclinical → greenhouse/wcg
-  ↻ Overjet: greenhouse/overjet → greenhouse/overjetai
-  ↻ Rula Health: greenhouse/rulahealth → greenhouse/rula
-  ↻ Ribbon Health: greenhouse/ribbon → greenhouse/ribbonhealth
-  ↻ Buoy Health: greenhouse/buoy → greenhouse/buoyhealth
-  ↻ Accel: greenhouse/accelpartners → greenhouse/accel
-  ↻ Crossover Health: greenhouse/crossoverhealth → greenhouse/crossover
-  ↻ Pomelo Care: ashby/pomelo → ashby/pomelocare
-  ↻ NOCD: greenhouse/nocdhealth → greenhouse/nocd
-  ↻ Navina: ashby/navina → ashby/navinaai
-  ↻ VideaHealth: ashby/videahealth → ashby/videa
-  ↻ H1: greenhouse/h1 → greenhouse/h1insights
-  ↻ Cadence: ashby/cadence → ashby/cadenceofa
-  ↻ Mochi Health: ashby/mochi → ashby/mochihealth
-  ↻ Nym Health: ashby/nym → ashby/nymhealth
+  batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 1/7: 0 fixes
+  batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 2/7: 0 fixes
+  batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 3/7: 0 fixes
+  batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 4/7: 0 fixes
+  batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 5/7: 0 fixes
+  batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 6/7: 0 fixes
+  batch of 39 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 7/7: 0 fixes
+Claude returned 0 fix entries total
 
-DONE — fixed 24 slugs, 159 marked suspectSlug (Claude unsure)
+DONE — fixed 0 slugs, 0 marked suspectSlug (Claude unsure)
