@@ -6,6 +6,4 @@ Found 4 users
 286 unique companies across all contacts
 Asking Claude about 80 new companies
 Using model: claude-sonnet-4-5
-Claude text length=8513, head='```json\n[\n  {\n    "name": "BioReference Laboratories",\n    "atsHint": "other",\n    "slug": "",\n    "workday": {}\n  },\n  {\n    "name": "rater8",\n    "atsHint": "other",\n    "slug": "",\n    "workday": {'
-Enriched 80 companies
-DONE — added 0 healthtech + 0 workday from contacts
+FATAL: Anthropic API HTTPError 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011ChnpfNem4mf8qWTH3yooW"}
