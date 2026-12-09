@@ -1,19 +1,10 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-08T15:05:19.920756+00:00",
-    "count": 29,
+    "scrapedAt": "2026-12-09T17:36:16.785039+00:00",
+    "count": 30,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
-    {
-      "id": "https://www.workatastartup.com/jobs/30657",
-      "title": "Mason",
-      "company": "Mason is the fastest way to take smart devices from idea to end user",
-      "url": "https://www.workatastartup.com/jobs/30657",
-      "location": "Full Stack Software Engineer",
-      "posted_at": "",
-      "description": ""
-    },
     {
       "id": "https://www.workatastartup.com/jobs/13302",
       "title": "Mason",
@@ -24,20 +15,29 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/111917",
-      "title": "Instawork",
-      "company": "A flexible work app that connects businesses with hourly workers.",
-      "url": "https://www.workatastartup.com/jobs/111917",
-      "location": "Platform Engineer - E3",
+      "id": "https://www.workatastartup.com/jobs/30657",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/30657",
+      "location": "Full Stack Software Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/69058",
+      "id": "https://www.workatastartup.com/jobs/107099",
       "title": "Instawork",
       "company": "A flexible work app that connects businesses with hourly workers.",
-      "url": "https://www.workatastartup.com/jobs/69058",
-      "location": "Staff Software Engineer",
+      "url": "https://www.workatastartup.com/jobs/107099",
+      "location": "Senior Mechanical Engineer - Robotics Hardware",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/95531",
+      "title": "Instawork",
+      "company": "A flexible work app that connects businesses with hourly workers.",
+      "url": "https://www.workatastartup.com/jobs/95531",
+      "location": "Staff Software Engineer - Instawork Robotics",
       "posted_at": "",
       "description": ""
     },
@@ -87,15 +87,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123905",
-      "title": "ProvenMetal",
-      "company": "AI-native electronics manufacturing for the American industrial base",
-      "url": "https://www.workatastartup.com/jobs/123905",
-      "location": "Head of Manufacturing",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/123906",
       "title": "ProvenMetal",
       "company": "AI-native electronics manufacturing for the American industrial base",
@@ -105,11 +96,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123106",
+      "id": "https://www.workatastartup.com/jobs/123905",
+      "title": "ProvenMetal",
+      "company": "AI-native electronics manufacturing for the American industrial base",
+      "url": "https://www.workatastartup.com/jobs/123905",
+      "location": "Head of Manufacturing",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/123108",
       "title": "Neuromorphic",
       "company": "Building robots to automate wetlabs",
-      "url": "https://www.workatastartup.com/jobs/123106",
-      "location": "Robotics Learning Intern",
+      "url": "https://www.workatastartup.com/jobs/123108",
+      "location": "Robotics Hardware Engineer (Member of Technical Staff) - San Francisco",
       "posted_at": "",
       "description": ""
     },
@@ -150,11 +150,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/118748",
+      "id": "https://www.workatastartup.com/jobs/118749",
       "title": "Aktoria Robotics",
       "company": "Human as API for robots",
-      "url": "https://www.workatastartup.com/jobs/118748",
-      "location": "Robotics Field Engineer",
+      "url": "https://www.workatastartup.com/jobs/118749",
+      "location": "Data Infrastructure Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -222,20 +222,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/100468",
-      "title": "CharacterQuilt",
-      "company": "Computer use agents to deploy enterprise marketing campaigns",
-      "url": "https://www.workatastartup.com/jobs/100468",
-      "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/100470",
       "title": "CharacterQuilt",
       "company": "Computer use agents to deploy enterprise marketing campaigns",
       "url": "https://www.workatastartup.com/jobs/100470",
       "location": "Member of Technical Staff, Agent Systems",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/100468",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100468",
+      "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
       "posted_at": "",
       "description": ""
     },
@@ -258,11 +258,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123434",
-      "title": "KelAI",
-      "company": "AI For Quantitative Finance",
-      "url": "https://www.workatastartup.com/jobs/123434",
-      "location": "AI Researcher",
+      "id": "https://www.workatastartup.com/jobs/125711",
+      "title": "Lab0",
+      "company": "Agent harness for ERP implementations",
+      "url": "https://www.workatastartup.com/jobs/125711",
+      "location": "Member of Technical Staff (MTS): Agent Harness",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/125712",
+      "title": "Lab0",
+      "company": "Agent harness for ERP implementations",
+      "url": "https://www.workatastartup.com/jobs/125712",
+      "location": "Forward Deployed Engineer (FDE): Enterprise Implementations",
       "posted_at": "",
       "description": ""
     }
