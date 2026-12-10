@@ -1,19 +1,10 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-09T17:36:16.785039+00:00",
+    "scrapedAt": "2026-12-10T19:06:32.749942+00:00",
     "count": 30,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
-    {
-      "id": "https://www.workatastartup.com/jobs/13302",
-      "title": "Mason",
-      "company": "Mason is the fastest way to take smart devices from idea to end user",
-      "url": "https://www.workatastartup.com/jobs/13302",
-      "location": "Software Engineer - Backend",
-      "posted_at": "",
-      "description": ""
-    },
     {
       "id": "https://www.workatastartup.com/jobs/30657",
       "title": "Mason",
@@ -24,11 +15,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/107099",
-      "title": "Instawork",
-      "company": "A flexible work app that connects businesses with hourly workers.",
-      "url": "https://www.workatastartup.com/jobs/107099",
-      "location": "Senior Mechanical Engineer - Robotics Hardware",
+      "id": "https://www.workatastartup.com/jobs/13302",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/13302",
+      "location": "Software Engineer - Backend",
       "posted_at": "",
       "description": ""
     },
@@ -38,6 +29,15 @@
       "company": "A flexible work app that connects businesses with hourly workers.",
       "url": "https://www.workatastartup.com/jobs/95531",
       "location": "Staff Software Engineer - Instawork Robotics",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/107099",
+      "title": "Instawork",
+      "company": "A flexible work app that connects businesses with hourly workers.",
+      "url": "https://www.workatastartup.com/jobs/107099",
+      "location": "Senior Mechanical Engineer - Robotics Hardware",
       "posted_at": "",
       "description": ""
     },
@@ -65,6 +65,24 @@
       "company": "Personal agent for retail investors",
       "url": "https://www.workatastartup.com/jobs/111785",
       "location": "Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/126272",
+      "title": "Verdun",
+      "company": "The world's most advanced security monitoring service",
+      "url": "https://www.workatastartup.com/jobs/126272",
+      "location": "Founding Computer Vision Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/128648",
+      "title": "Verdun",
+      "company": "The world's most advanced security monitoring service",
+      "url": "https://www.workatastartup.com/jobs/128648",
+      "location": "Backend Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -114,11 +132,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/124424",
+      "id": "https://www.workatastartup.com/jobs/123107",
       "title": "Neuromorphic",
       "company": "Building robots to automate wetlabs",
-      "url": "https://www.workatastartup.com/jobs/124424",
-      "location": "Robotics Hardware Intern (Winter, Dec 15th - January 15th)",
+      "url": "https://www.workatastartup.com/jobs/123107",
+      "location": "Robotics Software Engineer (Member of Technical Staff) - San Francisco",
       "posted_at": "",
       "description": ""
     },
@@ -132,11 +150,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106944",
+      "id": "https://www.workatastartup.com/jobs/106940",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106944",
-      "location": "Applied AI",
+      "url": "https://www.workatastartup.com/jobs/106940",
+      "location": "Forward-Deployed Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -150,15 +168,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/118749",
-      "title": "Aktoria Robotics",
-      "company": "Human as API for robots",
-      "url": "https://www.workatastartup.com/jobs/118749",
-      "location": "Data Infrastructure Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/120992",
       "title": "Aktoria Robotics",
       "company": "Human as API for robots",
@@ -168,20 +177,29 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120399",
-      "title": "Ooak Data",
-      "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/120399",
-      "location": "Lead ML Engineer",
+      "id": "https://www.workatastartup.com/jobs/118748",
+      "title": "Aktoria Robotics",
+      "company": "Human as API for robots",
+      "url": "https://www.workatastartup.com/jobs/118748",
+      "location": "Robotics Field Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/118682",
+      "id": "https://www.workatastartup.com/jobs/112051",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/118682",
-      "location": "Lead Software Engineer",
+      "url": "https://www.workatastartup.com/jobs/112051",
+      "location": "Head of Engineering",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/123830",
+      "title": "Ooak Data",
+      "company": "We turn company data into training data",
+      "url": "https://www.workatastartup.com/jobs/123830",
+      "location": "Senior DevOps Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -222,15 +240,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/100470",
-      "title": "CharacterQuilt",
-      "company": "Computer use agents to deploy enterprise marketing campaigns",
-      "url": "https://www.workatastartup.com/jobs/100470",
-      "location": "Member of Technical Staff, Agent Systems",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/100468",
       "title": "CharacterQuilt",
       "company": "Computer use agents to deploy enterprise marketing campaigns",
@@ -240,11 +249,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120474",
-      "title": "Armature",
-      "company": "We get your product picked by coding agents.",
-      "url": "https://www.workatastartup.com/jobs/120474",
-      "location": "Founding Engineer, Product",
+      "id": "https://www.workatastartup.com/jobs/100470",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100470",
+      "location": "Member of Technical Staff, Agent Systems",
       "posted_at": "",
       "description": ""
     },
@@ -258,20 +267,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/125711",
-      "title": "Lab0",
-      "company": "Agent harness for ERP implementations",
-      "url": "https://www.workatastartup.com/jobs/125711",
-      "location": "Member of Technical Staff (MTS): Agent Harness",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/125712",
-      "title": "Lab0",
-      "company": "Agent harness for ERP implementations",
-      "url": "https://www.workatastartup.com/jobs/125712",
-      "location": "Forward Deployed Engineer (FDE): Enterprise Implementations",
+      "id": "https://www.workatastartup.com/jobs/120474",
+      "title": "Armature",
+      "company": "We get your product picked by coding agents.",
+      "url": "https://www.workatastartup.com/jobs/120474",
+      "location": "Founding Engineer, Product",
       "posted_at": "",
       "description": ""
     }
