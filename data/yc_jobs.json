@@ -1,25 +1,25 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-15T23:58:13.786889+00:00",
-    "count": 29,
+    "scrapedAt": "2026-12-16T14:59:58.037078+00:00",
+    "count": 30,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
-    {
-      "id": "https://www.workatastartup.com/jobs/30657",
-      "title": "Mason",
-      "company": "Mason is the fastest way to take smart devices from idea to end user",
-      "url": "https://www.workatastartup.com/jobs/30657",
-      "location": "Full Stack Software Engineer",
-      "posted_at": "",
-      "description": ""
-    },
     {
       "id": "https://www.workatastartup.com/jobs/13302",
       "title": "Mason",
       "company": "Mason is the fastest way to take smart devices from idea to end user",
       "url": "https://www.workatastartup.com/jobs/13302",
       "location": "Software Engineer - Backend",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/30657",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/30657",
+      "location": "Full Stack Software Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -33,15 +33,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/125701",
-      "title": "Render",
-      "company": "AI CMO that puts marketing on autopilot",
-      "url": "https://www.workatastartup.com/jobs/125701",
-      "location": "Founding Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/111785",
       "title": "Volaren",
       "company": "Personal agent for retail investors",
@@ -51,20 +42,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/126272",
-      "title": "Verdun",
-      "company": "The world's most advanced security monitoring service",
-      "url": "https://www.workatastartup.com/jobs/126272",
-      "location": "Founding Computer Vision Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/128648",
       "title": "Verdun",
       "company": "The world's most advanced security monitoring service",
       "url": "https://www.workatastartup.com/jobs/128648",
       "location": "Backend Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/126272",
+      "title": "Verdun",
+      "company": "The world's most advanced security monitoring service",
+      "url": "https://www.workatastartup.com/jobs/126272",
+      "location": "Founding Computer Vision Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -105,20 +96,20 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/123107",
+      "title": "Neuromorphic",
+      "company": "Building robots to automate wetlabs",
+      "url": "https://www.workatastartup.com/jobs/123107",
+      "location": "Robotics Software Engineer (Member of Technical Staff) - San Francisco",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/124424",
       "title": "Neuromorphic",
       "company": "Building robots to automate wetlabs",
       "url": "https://www.workatastartup.com/jobs/124424",
       "location": "Robotics Hardware Intern (Winter, Dec 15th - January 15th)",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/123106",
-      "title": "Neuromorphic",
-      "company": "Building robots to automate wetlabs",
-      "url": "https://www.workatastartup.com/jobs/123106",
-      "location": "Robotics Learning Intern",
       "posted_at": "",
       "description": ""
     },
@@ -132,20 +123,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106942",
+      "id": "https://www.workatastartup.com/jobs/106940",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106942",
-      "location": "Software Engineering Intern",
+      "url": "https://www.workatastartup.com/jobs/106940",
+      "location": "Forward-Deployed Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106944",
+      "id": "https://www.workatastartup.com/jobs/106941",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106944",
-      "location": "Applied AI",
+      "url": "https://www.workatastartup.com/jobs/106941",
+      "location": "Machine Learning Researcher",
       "posted_at": "",
       "description": ""
     },
@@ -159,29 +150,29 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120992",
+      "id": "https://www.workatastartup.com/jobs/118749",
       "title": "Aktoria Robotics",
       "company": "Human as API for robots",
-      "url": "https://www.workatastartup.com/jobs/120992",
-      "location": "Founding Engineer, Founder's Office",
+      "url": "https://www.workatastartup.com/jobs/118749",
+      "location": "Data Infrastructure Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/99220",
+      "id": "https://www.workatastartup.com/jobs/99221",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/99220",
-      "location": "Software Engineer Senior",
+      "url": "https://www.workatastartup.com/jobs/99221",
+      "location": "Data engineer senior",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/112051",
+      "id": "https://www.workatastartup.com/jobs/123830",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/112051",
-      "location": "Head of Engineering",
+      "url": "https://www.workatastartup.com/jobs/123830",
+      "location": "Senior DevOps Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -263,6 +254,24 @@
       "company": "AI security that self-improves",
       "url": "https://www.workatastartup.com/jobs/129507",
       "location": "Founding Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/120474",
+      "title": "Armature",
+      "company": "We get your product picked by coding agents.",
+      "url": "https://www.workatastartup.com/jobs/120474",
+      "location": "Founding Engineer, Product",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/120475",
+      "title": "Armature",
+      "company": "We get your product picked by coding agents.",
+      "url": "https://www.workatastartup.com/jobs/120475",
+      "location": "Founding Engineer, Applied AI Research",
       "posted_at": "",
       "description": ""
     }
