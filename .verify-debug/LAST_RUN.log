@@ -76,6 +76,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] cityblock                 ← Cityblock Health
   ✗ DEAD [greenhouse] carbonhealth              ← Carbon Health
   ✗ DEAD [greenhouse] priviahealth              ← Privia Health
+  ✗ DEAD [lever     ] wayspring                 ← Wayspring
   ✗ DEAD [greenhouse] lyric                     ← Lyric (formerly ClaimsXten)
   ✗ DEAD [greenhouse] healthedge                ← HealthEdge
   ✗ DEAD [lever     ] vatica                    ← Vatica Health
@@ -84,7 +85,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] aetion                    ← Aetion
   ✗ DEAD [greenhouse] apixio                    ← Apixio
   ✗ DEAD [greenhouse] cleardata                 ← ClearDATA
-  ...progress: 150/443 valid=46 dead=83 skipped=21
+  ...progress: 150/443 valid=46 dead=84 skipped=20
   ✗ DEAD [ashby     ] hippocratic               ← Hippocratic AI
   ✗ DEAD [lever     ] forgehealth               ← Forge Health
   ✗ DEAD [greenhouse] wellth                    ← Wellth
@@ -119,7 +120,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] drchrono                  ← DrChrono
   ✗ DEAD [lever     ] patientping               ← PatientPing
   ✗ DEAD [lever     ] healthgorilla             ← Health Gorilla
-  ...progress: 200/443 valid=61 dead=117 skipped=22
+  ...progress: 200/443 valid=62 dead=118 skipped=20
   ✗ DEAD [greenhouse] bamboohealth              ← Bamboo Health
   ✗ DEAD [lever     ] 1uphealth                 ← 1upHealth
   ✗ DEAD [lever     ] protenus                  ← Protenus
@@ -137,7 +138,6 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [lever     ] caredox                   ← CareDox
   ✗ DEAD [ashby     ] violet                    ← Violet
   ✗ DEAD [lever     ] wingspanhealth            ← Wingspan Health
-  ✗ DEAD [lever     ] codametrix                ← CodaMetrix
   ✗ DEAD [greenhouse] notablehealth             ← Notable
   ✗ DEAD [ashby     ] suki.ai                   ← Suki
   ✗ DEAD [ashby     ] deepscribe                ← DeepScribe
@@ -161,7 +161,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] laseraway                 ← LaserAway
   ✗ DEAD [ashby     ] nexhealth                 ← NexHealth
   ✗ DEAD [greenhouse] prescryptive              ← Prescryptive
-  ...progress: 250/443 valid=70 dead=158 skipped=22
+  ...progress: 250/443 valid=71 dead=158 skipped=21
   ✗ DEAD [lever     ] superhuman                ← Superhuman
   ✗ DEAD [greenhouse] rxbenefits                ← RxBenefits
   ✗ DEAD [ashby     ] cleerly                   ← Cleerly
@@ -192,7 +192,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] altasciences              ← Altasciences
   ✗ DEAD [lever     ] stellar                   ← Stellar Dental
   ✗ DEAD [lever     ] springfertility           ← Spring Fertility
-  ...progress: 300/443 valid=90 dead=188 skipped=22
+  ...progress: 300/443 valid=91 dead=188 skipped=21
   ✗ DEAD [greenhouse] winfertility              ← WIN Fertility
   ✗ DEAD [ashby     ] twentyeighthealth         ← Twentyeight Health
   ✗ DEAD [ashby     ] workithealth              ← Workit Health
@@ -231,7 +231,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] seniorly                  ← Seniorly
   ✗ DEAD [lever     ] medly                     ← Medly Pharmacy
   ✗ DEAD [lever     ] kalderos                  ← Kalderos
-  ...progress: 350/443 valid=102 dead=226 skipped=22
+  ...progress: 350/443 valid=103 dead=226 skipped=21
   ✗ DEAD [lever     ] scriptdrop                ← ScriptDrop
   ✗ DEAD [ashby     ] lynxhealth                ← Lynx Health
   ✗ DEAD [greenhouse] ribbonhealth              ← Ribbon Health
@@ -261,7 +261,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] navinaai                  ← Navina
   ✗ DEAD [ashby     ] videa                     ← VideaHealth
   ✗ DEAD [greenhouse] leantaas                  ← LeanTaaS
-  ...progress: 400/443 valid=123 dead=255 skipped=22
+  ...progress: 400/443 valid=124 dead=255 skipped=21
   ✗ DEAD [greenhouse] laudio                    ← Laudio
   ✗ DEAD [greenhouse] carrumhealth              ← Carrum Health
   ✗ DEAD [greenhouse] lanterncare               ← Lantern Care
@@ -287,7 +287,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [lever     ] pager                     ← Pager
   ✗ DEAD [greenhouse] forrester                 ← Forrester
 
-Probe done — valid:141 dead:279 skipped:23
+Probe done — valid:142 dead:279 skipped:22
 
 Asking Claude for correct slugs for 279 dead entries...
   batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
