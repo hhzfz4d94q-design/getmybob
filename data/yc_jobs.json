@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-18T10:14:01.134643+00:00",
+    "scrapedAt": "2026-12-19T09:47:41.510270+00:00",
     "count": 29,
     "source": "workatastartup.com via Playwright"
   },
@@ -87,15 +87,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123905",
-      "title": "ProvenMetal",
-      "company": "AI-native electronics manufacturing for the American industrial base",
-      "url": "https://www.workatastartup.com/jobs/123905",
-      "location": "Head of Manufacturing",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/123906",
       "title": "ProvenMetal",
       "company": "AI-native electronics manufacturing for the American industrial base",
@@ -105,11 +96,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123108",
-      "title": "Neuromorphic",
-      "company": "Building robots to automate wetlabs",
-      "url": "https://www.workatastartup.com/jobs/123108",
-      "location": "Robotics Hardware Engineer (Member of Technical Staff) - San Francisco",
+      "id": "https://www.workatastartup.com/jobs/123905",
+      "title": "ProvenMetal",
+      "company": "AI-native electronics manufacturing for the American industrial base",
+      "url": "https://www.workatastartup.com/jobs/123905",
+      "location": "Head of Manufacturing",
       "posted_at": "",
       "description": ""
     },
@@ -123,6 +114,15 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/123106",
+      "title": "Neuromorphic",
+      "company": "Building robots to automate wetlabs",
+      "url": "https://www.workatastartup.com/jobs/123106",
+      "location": "Robotics Learning Intern",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/120831",
       "title": "LATO",
       "company": "Predict how market participants behave",
@@ -132,29 +132,29 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106940",
+      "id": "https://www.workatastartup.com/jobs/106944",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106940",
-      "location": "Forward-Deployed Engineer",
+      "url": "https://www.workatastartup.com/jobs/106944",
+      "location": "Applied AI",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106942",
+      "id": "https://www.workatastartup.com/jobs/106941",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106942",
-      "location": "Software Engineering Intern",
+      "url": "https://www.workatastartup.com/jobs/106941",
+      "location": "Machine Learning Researcher",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/118748",
+      "id": "https://www.workatastartup.com/jobs/120992",
       "title": "Aktoria Robotics",
       "company": "Human as API for robots",
-      "url": "https://www.workatastartup.com/jobs/118748",
-      "location": "Robotics Field Engineer",
+      "url": "https://www.workatastartup.com/jobs/120992",
+      "location": "Founding Engineer, Founder's Office",
       "posted_at": "",
       "description": ""
     },
@@ -168,20 +168,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/99220",
+      "id": "https://www.workatastartup.com/jobs/123830",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/99220",
-      "location": "Software Engineer Senior",
+      "url": "https://www.workatastartup.com/jobs/123830",
+      "location": "Senior DevOps Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/118682",
+      "id": "https://www.workatastartup.com/jobs/120399",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/118682",
-      "location": "Lead Software Engineer",
+      "url": "https://www.workatastartup.com/jobs/120399",
+      "location": "Lead ML Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -195,20 +195,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/130133",
-      "title": "Pango",
-      "company": "Agentic OS for e-commerce operations",
-      "url": "https://www.workatastartup.com/jobs/130133",
-      "location": "Summer Internship 2027 (Software Development)",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/112412",
       "title": "Pango",
       "company": "Agentic OS for e-commerce operations",
       "url": "https://www.workatastartup.com/jobs/112412",
       "location": "Founding Engineer (Full-stack)",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/130133",
+      "title": "Pango",
+      "company": "Agentic OS for e-commerce operations",
+      "url": "https://www.workatastartup.com/jobs/130133",
+      "location": "Summer Internship 2027 (Software Development)",
       "posted_at": "",
       "description": ""
     },
