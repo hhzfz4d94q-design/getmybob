@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-23T11:05:44.487215+00:00",
-    "count": 29,
+    "scrapedAt": "2026-12-24T11:07:08.634739+00:00",
+    "count": 30,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
@@ -33,15 +33,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/125701",
-      "title": "Render",
-      "company": "AI CMO that puts marketing on autopilot",
-      "url": "https://www.workatastartup.com/jobs/125701",
-      "location": "Founding Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/126866",
       "title": "Mantle Machines",
       "company": "The pit crew for machines and robots.",
@@ -60,15 +51,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/126272",
-      "title": "Verdun",
-      "company": "The world's most advanced security monitoring service",
-      "url": "https://www.workatastartup.com/jobs/126272",
-      "location": "Founding Computer Vision Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/128648",
       "title": "Verdun",
       "company": "The world's most advanced security monitoring service",
@@ -78,11 +60,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/126054",
-      "title": "Epsilab",
-      "company": "Long horizon reinforcement learning environments from real-life data",
-      "url": "https://www.workatastartup.com/jobs/126054",
-      "location": "Member of Technical Staff, Software Engineer",
+      "id": "https://www.workatastartup.com/jobs/126272",
+      "title": "Verdun",
+      "company": "The world's most advanced security monitoring service",
+      "url": "https://www.workatastartup.com/jobs/126272",
+      "location": "Founding Computer Vision Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -96,20 +78,20 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/126054",
+      "title": "Epsilab",
+      "company": "Long horizon reinforcement learning environments from real-life data",
+      "url": "https://www.workatastartup.com/jobs/126054",
+      "location": "Member of Technical Staff, Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/98294",
       "title": "Locke",
       "company": "The First AI Government Affairs Firm.",
       "url": "https://www.workatastartup.com/jobs/98294",
       "location": "Member of Technical Staff",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/123905",
-      "title": "ProvenMetal",
-      "company": "AI-native electronics manufacturing for the American industrial base",
-      "url": "https://www.workatastartup.com/jobs/123905",
-      "location": "Head of Manufacturing",
       "posted_at": "",
       "description": ""
     },
@@ -123,6 +105,15 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/123905",
+      "title": "ProvenMetal",
+      "company": "AI-native electronics manufacturing for the American industrial base",
+      "url": "https://www.workatastartup.com/jobs/123905",
+      "location": "Head of Manufacturing",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/120831",
       "title": "LATO",
       "company": "Predict how market participants behave",
@@ -132,29 +123,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106942",
+      "id": "https://www.workatastartup.com/jobs/106940",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106942",
-      "location": "Software Engineering Intern",
+      "url": "https://www.workatastartup.com/jobs/106940",
+      "location": "Forward-Deployed Engineer",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106944",
+      "id": "https://www.workatastartup.com/jobs/106941",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106944",
-      "location": "Applied AI",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/120399",
-      "title": "Ooak Data",
-      "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/120399",
-      "location": "Lead ML Engineer",
+      "url": "https://www.workatastartup.com/jobs/106941",
+      "location": "Machine Learning Researcher",
       "posted_at": "",
       "description": ""
     },
@@ -164,6 +146,15 @@
       "company": "We turn company data into training data",
       "url": "https://www.workatastartup.com/jobs/99220",
       "location": "Senior Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/120399",
+      "title": "Ooak Data",
+      "company": "We turn company data into training data",
+      "url": "https://www.workatastartup.com/jobs/120399",
+      "location": "Lead ML Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -222,20 +213,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/100470",
-      "title": "CharacterQuilt",
-      "company": "Computer use agents to deploy enterprise marketing campaigns",
-      "url": "https://www.workatastartup.com/jobs/100470",
-      "location": "Member of Technical Staff, Agent Systems",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/100468",
       "title": "CharacterQuilt",
       "company": "Computer use agents to deploy enterprise marketing campaigns",
       "url": "https://www.workatastartup.com/jobs/100468",
       "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/100470",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100470",
+      "location": "Member of Technical Staff, Agent Systems",
       "posted_at": "",
       "description": ""
     },
@@ -249,6 +240,15 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/120475",
+      "title": "Armature",
+      "company": "We get your product picked by coding agents.",
+      "url": "https://www.workatastartup.com/jobs/120475",
+      "location": "Founding Engineer, Applied AI Research",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/120474",
       "title": "Armature",
       "company": "We get your product picked by coding agents.",
@@ -258,11 +258,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120475",
-      "title": "Armature",
-      "company": "We get your product picked by coding agents.",
-      "url": "https://www.workatastartup.com/jobs/120475",
-      "location": "Founding Engineer, Applied AI Research",
+      "id": "https://www.workatastartup.com/jobs/124464",
+      "title": "Reason",
+      "company": "Reason is world's most effective agent on cost per task",
+      "url": "https://www.workatastartup.com/jobs/124464",
+      "location": "Member of Technical Staff, Evals",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/124226",
+      "title": "Reason",
+      "company": "Reason is world's most effective agent on cost per task",
+      "url": "https://www.workatastartup.com/jobs/124226",
+      "location": "Member of Technical Staff, Infrastructure",
       "posted_at": "",
       "description": ""
     }
