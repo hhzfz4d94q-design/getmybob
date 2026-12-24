@@ -33,7 +33,7 @@
   [21/479] prescriberpoint: 0 jobs (slug may be invalid)
   [22/479] lumimeds: 32 jobs
   [23/479] smarterdxprivate: 0 jobs (slug may be invalid)
-  [24/479] smarterdx: 2 jobs
+  [24/479] smarterdx: 0 jobs (slug may be invalid)
   [25/479] midihealth: 53 jobs
   [26/479] shieldshealthsolutions: 80 jobs
   [27/479] coherehealth: 58 jobs
@@ -73,7 +73,7 @@
   [61/479] hingehealth: 0 jobs (slug may be invalid)
   [62/479] carbonhealth: 0 jobs (slug may be invalid)
   [63/479] color: 0 jobs (slug may be invalid)
-  [64/479] komodohealth: 22 jobs
+  [64/479] komodohealth: 21 jobs
   [65/479] includedhealth: 0 jobs (slug may be invalid)
   [66/479] headway: 0 jobs (slug may be invalid)
   [67/479] lyrahealth: 0 jobs (slug may be invalid)
@@ -139,7 +139,7 @@
   [127/479] vivante: 0 jobs (slug may be invalid)
   [128/479] ?: 724 jobs
   [129/479] ?: 0 jobs (slug may be invalid)
-  [130/479] ?: 282 jobs
+  [130/479] ?: 283 jobs
   [131/479] ?: 75 jobs
   [132/479] ?: 54 jobs
   [133/479] ?: 218 jobs
@@ -160,7 +160,7 @@
   [148/479] ?: 0 jobs (slug may be invalid)
   [149/479] ?: 0 jobs (slug may be invalid)
   [150/479] ?: 0 jobs (slug may be invalid)
-  [151/479] ?: 318 jobs
+  [151/479] ?: 317 jobs
   [152/479] ?: 117 jobs
   [153/479] ?: 0 jobs (slug may be invalid)
   [154/479] ?: 0 jobs (slug may be invalid)
@@ -476,7 +476,7 @@
   [464/479] welbehealth: 121 jobs
   [465/479] homeward: 3 jobs
   [466/479] mainstreethealth: 11 jobs
-  [467/479] hopscotchprimarycare: 27 jobs
+  [467/479] hopscotchprimarycare: 26 jobs
   [468/479] marathonhealth: 0 jobs (slug may be invalid)
   [469/479] optimizehealth: 0 jobs (slug may be invalid)
   [470/479] moxehealth: 3 jobs
@@ -487,7 +487,7 @@
   [475/479] firstdatabank: 0 jobs (slug may be invalid)
   [476/479] abcfitness: 0 jobs (slug may be invalid)
   [477/479] doordash: 0 jobs (slug may be invalid)
-  [478/479] exiger: 50 jobs
+  [478/479] exiger: 51 jobs
   [479/479] forrester: 0 jobs (slug may be invalid)
 
 [lever] 148 companies
@@ -504,7 +504,7 @@
   [11/148] caremessage: 0 jobs (slug may be invalid)
   [12/148] h1: 20 jobs
   [13/148] mcra: 0 jobs (slug may be invalid)
-  [14/148] aledade: 84 jobs
+  [14/148] aledade: 87 jobs
   [15/148] includedhealth: 23 jobs
   [16/148] lyrahealth: 423 jobs
   [17/148] glooko: 0 jobs (slug may be invalid)
@@ -805,7 +805,7 @@
   [23/40] ?: 0 jobs (slug may be invalid)
   [24/40] ?: 0 jobs (slug may be invalid)
   [25/40] ?: 0 jobs (slug may be invalid)
-  [26/40] ?: 0 jobs (slug may be invalid)
+  [26/40] ?: 4 jobs
   [27/40] ?: 0 jobs (slug may be invalid)
   [28/40] ?: 0 jobs (slug may be invalid)
   [29/40] ?: 0 jobs (slug may be invalid)
@@ -822,7 +822,7 @@
   [40/40] calibrate: 0 jobs (slug may be invalid)
 
 [workday] 222 companies
-  [1/222] Pfizer: 0 jobs (slug may be invalid)
+  [1/222] Pfizer: 20 jobs
   [2/222] Merck (MSD): 0 jobs (slug may be invalid)
   [3/222] CVS Health: 0 jobs (slug may be invalid)
   [4/222] Capital One: 200 jobs
@@ -837,7 +837,7 @@
   [13/222] Truist: 0 jobs (slug may be invalid)
   [14/222] PNC: 0 jobs (slug may be invalid)
   [15/222] US Bank: 0 jobs (slug may be invalid)
-  [16/222] MUFG Americas: 20 jobs
+  [16/222] MUFG Americas: 0 jobs (slug may be invalid)
   [17/222] Mizuho Americas: 0 jobs (slug may be invalid)
   [18/222] Flagstar Bank: 0 jobs (slug may be invalid)
   [19/222] S&P Global: 0 jobs (slug may be invalid)
@@ -857,7 +857,7 @@
   [33/222] Bristol Myers Squibb: 0 jobs (slug may be invalid)
   [34/222] Gilead Sciences: 0 jobs (slug may be invalid)
   [35/222] Amgen: 0 jobs (slug may be invalid)
-  [36/222] Sanofi: 40 jobs
+  [36/222] Sanofi: 0 jobs (slug may be invalid)
   [37/222] Regeneron: 0 jobs (slug may be invalid)
   [38/222] Takeda: 0 jobs (slug may be invalid)
   [39/222] Kaiser Permanente: 0 jobs (slug may be invalid)
@@ -1348,34 +1348,34 @@
 [himss] 1 companies
   [1/1] HIMSS Career Center: 0 jobs (slug may be invalid)
 
-Totals: {'greenhouse': 8900, 'lever': 743, 'ashby': 1302, 'workday': 260, 'smartrecruiters': 9, 'wellfound': 98, 'remoteok': 100, 'yc': 30, 'hn_hiring': 190}
-Failures: 1073 (companies returned no data — likely bad slugs)
+Totals: {'greenhouse': 8897, 'lever': 746, 'ashby': 1302, 'workday': 220, 'workable': 4, 'smartrecruiters': 9, 'wellfound': 98, 'remoteok': 100, 'yc': 30, 'hn_hiring': 190}
+Failures: 1074 (companies returned no data — likely bad slugs)
 [users] loaded 4 from Worker
 
 [multi-user] generating dashboards for 4 users
 [diag:geetu] loaded profile, targetCompanies len=23, first={'name': 'Veeva Systems', 'atsHint': 'workday', 'atsUrl': 'https://veeva.wd1.myworkdayjobs.com/veeva_careers', 'why': 'Cloud SaaS leader in life sciences with constant demand for senior product and transformation leaders who bridge pharma and technology'}
 [skills-profile:geetu] Senior digital transformation and product leader at the intersection of healthcare and technology · 65 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[location-remote:geetu] filter pref='hybrid' locs=['New York City', 'New Jersey', 'Remote (US)'] kept 2651/2651
-[why-hidden:geetu] classified 2000 hidden jobs (of 11260 total dropped)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
+[location-remote:geetu] filter pref='hybrid' locs=['New York City', 'New Jersey', 'Remote (US)'] kept 2661/2661
+[why-hidden:geetu] classified 2000 hidden jobs (of 11224 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/geetu.html
 [diag:amit-arora] loaded profile, targetCompanies len=25, first={'name': 'Webster Bank', 'atsHint': 'workday', 'atsUrl': 'https://websterbank.wd1.myworkdayjobs.com/WebsterBankCareers', 'why': "Super-regional commercial bank with active GRC and digital transformation hiring at the SVP/MD level, directly aligned to Amit's IDB Bank and Bank Leumi profile."}
 [skills-profile:amit-arora] Senior technology and GRC executive specializing in digital transformation, risk management, and M&A integration within banking and capital markets · 13 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[location-remote:amit-arora] filter pref='hybrid' locs=['New York City', 'Remote (US)'] kept 1088/1088
-[why-hidden:amit-arora] classified 2000 hidden jobs (of 11260 total dropped)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
+[location-remote:amit-arora] filter pref='hybrid' locs=['New York City', 'Remote (US)'] kept 1075/1075
+[why-hidden:amit-arora] classified 2000 hidden jobs (of 11224 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/amit-arora.html
 [diag:ishika-arora] loaded profile, targetCompanies len=0, first=None
 [skills-profile:ishika-arora] ? · 0 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[why-hidden:ishika-arora] classified 2000 hidden jobs (of 11260 total dropped)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
+[why-hidden:ishika-arora] classified 2000 hidden jobs (of 11224 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/ishika-arora.html
 [diag:radhika-kalra] loaded profile, targetCompanies len=0, first=None
 [skills-profile:radhika-kalra] ? · 0 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[why-hidden:radhika-kalra] classified 2000 hidden jobs (of 11260 total dropped)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
+[why-hidden:radhika-kalra] classified 2000 hidden jobs (of 11224 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/radhika-kalra.html
