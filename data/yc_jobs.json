@@ -1,25 +1,25 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-24T11:07:08.634739+00:00",
+    "scrapedAt": "2026-12-25T11:16:21.311305+00:00",
     "count": 30,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
-    {
-      "id": "https://www.workatastartup.com/jobs/13302",
-      "title": "Mason",
-      "company": "Mason is the fastest way to take smart devices from idea to end user",
-      "url": "https://www.workatastartup.com/jobs/13302",
-      "location": "Software Engineer - Backend",
-      "posted_at": "",
-      "description": ""
-    },
     {
       "id": "https://www.workatastartup.com/jobs/30657",
       "title": "Mason",
       "company": "Mason is the fastest way to take smart devices from idea to end user",
       "url": "https://www.workatastartup.com/jobs/30657",
       "location": "Full Stack Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/13302",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/13302",
+      "location": "Software Engineer - Backend",
       "posted_at": "",
       "description": ""
     },
@@ -51,15 +51,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/128648",
-      "title": "Verdun",
-      "company": "The world's most advanced security monitoring service",
-      "url": "https://www.workatastartup.com/jobs/128648",
-      "location": "Backend Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/126272",
       "title": "Verdun",
       "company": "The world's most advanced security monitoring service",
@@ -69,11 +60,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/121224",
-      "title": "Epsilab",
-      "company": "Long horizon reinforcement learning environments from real-life data",
-      "url": "https://www.workatastartup.com/jobs/121224",
-      "location": "Member of Technical Staff, Research Engineer (Reinforcement Learning)",
+      "id": "https://www.workatastartup.com/jobs/128648",
+      "title": "Verdun",
+      "company": "The world's most advanced security monitoring service",
+      "url": "https://www.workatastartup.com/jobs/128648",
+      "location": "Backend Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -83,6 +74,15 @@
       "company": "Long horizon reinforcement learning environments from real-life data",
       "url": "https://www.workatastartup.com/jobs/126054",
       "location": "Member of Technical Staff, Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/121224",
+      "title": "Epsilab",
+      "company": "Long horizon reinforcement learning environments from real-life data",
+      "url": "https://www.workatastartup.com/jobs/121224",
+      "location": "Member of Technical Staff, Research Engineer (Reinforcement Learning)",
       "posted_at": "",
       "description": ""
     },
@@ -123,29 +123,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106940",
+      "id": "https://www.workatastartup.com/jobs/106944",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106940",
-      "location": "Forward-Deployed Engineer",
+      "url": "https://www.workatastartup.com/jobs/106944",
+      "location": "Applied AI",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106941",
+      "id": "https://www.workatastartup.com/jobs/106942",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106941",
-      "location": "Machine Learning Researcher",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/99220",
-      "title": "Ooak Data",
-      "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/99220",
-      "location": "Senior Software Engineer",
+      "url": "https://www.workatastartup.com/jobs/106942",
+      "location": "Software Engineering Intern",
       "posted_at": "",
       "description": ""
     },
@@ -155,6 +146,15 @@
       "company": "We turn company data into training data",
       "url": "https://www.workatastartup.com/jobs/120399",
       "location": "Lead ML Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/123830",
+      "title": "Ooak Data",
+      "company": "We turn company data into training data",
+      "url": "https://www.workatastartup.com/jobs/123830",
+      "location": "Senior DevOps Engineer",
       "posted_at": "",
       "description": ""
     },
