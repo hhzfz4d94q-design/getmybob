@@ -495,7 +495,7 @@
   [2/148] CollectlyInc: 12 jobs
   [3/148] canvasmedical: 6 jobs
   [4/148] zushealth: 0 jobs (slug may be invalid)
-  [5/148] januaryinc: 0 jobs (slug may be invalid)
+  [5/148] januaryinc: 1 jobs
   [6/148] RyzLabs: 35 jobs
   [7/148] heartbeathealth: 36 jobs
   [8/148] circadiahealth: 56 jobs
@@ -822,8 +822,8 @@
   [40/40] calibrate: 0 jobs (slug may be invalid)
 
 [workday] 222 companies
-  [1/222] Pfizer: 20 jobs
-  [2/222] Merck (MSD): 0 jobs (slug may be invalid)
+  [1/222] Pfizer: 0 jobs (slug may be invalid)
+  [2/222] Merck (MSD): 20 jobs
   [3/222] CVS Health: 0 jobs (slug may be invalid)
   [4/222] Capital One: 200 jobs
   [5/222] Wells Fargo: 0 jobs (slug may be invalid)
@@ -1294,7 +1294,7 @@
   [30/34] ?: 0 jobs (slug may be invalid)
   [31/34] ?: 0 jobs (slug may be invalid)
   [32/34] ?: 0 jobs (slug may be invalid)
-  [33/34] ?: 15 jobs
+  [33/34] ?: 14 jobs
   [34/34] ?: 0 jobs (slug may be invalid)
 
 [trueup] 34 companies
@@ -1348,34 +1348,34 @@
 [himss] 1 companies
   [1/1] HIMSS Career Center: 0 jobs (slug may be invalid)
 
-Totals: {'greenhouse': 8887, 'lever': 745, 'ashby': 1302, 'workday': 220, 'workable': 4, 'smartrecruiters': 9, 'wellfound': 99, 'remoteok': 100, 'yc': 30, 'hn_hiring': 190}
-Failures: 1075 (companies returned no data — likely bad slugs)
+Totals: {'greenhouse': 8887, 'lever': 746, 'ashby': 1302, 'workday': 220, 'workable': 4, 'smartrecruiters': 9, 'wellfound': 98, 'remoteok': 100, 'yc': 30, 'hn_hiring': 190}
+Failures: 1074 (companies returned no data — likely bad slugs)
 [users] loaded 4 from Worker
 
 [multi-user] generating dashboards for 4 users
 [diag:geetu] loaded profile, targetCompanies len=23, first={'name': 'Veeva Systems', 'atsHint': 'workday', 'atsUrl': 'https://veeva.wd1.myworkdayjobs.com/veeva_careers', 'why': 'Cloud SaaS leader in life sciences with constant demand for senior product and transformation leaders who bridge pharma and technology'}
 [skills-profile:geetu] Senior digital transformation and product leader at the intersection of healthcare and technology · 65 keywords
-[velocity] 130 actively-scaling companies (3+ senior roles in 30d)
-[location-remote:geetu] filter pref='hybrid' locs=['New York City', 'New Jersey', 'Remote (US)'] kept 2661/2661
-[why-hidden:geetu] classified 2000 hidden jobs (of 11215 total dropped)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
+[location-remote:geetu] filter pref='hybrid' locs=['New York City', 'New Jersey', 'Remote (US)'] kept 2666/2666
+[why-hidden:geetu] classified 2000 hidden jobs (of 11218 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/geetu.html
 [diag:amit-arora] loaded profile, targetCompanies len=25, first={'name': 'Webster Bank', 'atsHint': 'workday', 'atsUrl': 'https://websterbank.wd1.myworkdayjobs.com/WebsterBankCareers', 'why': "Super-regional commercial bank with active GRC and digital transformation hiring at the SVP/MD level, directly aligned to Amit's IDB Bank and Bank Leumi profile."}
 [skills-profile:amit-arora] Senior technology and GRC executive specializing in digital transformation, risk management, and M&A integration within banking and capital markets · 13 keywords
-[velocity] 130 actively-scaling companies (3+ senior roles in 30d)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
 [location-remote:amit-arora] filter pref='hybrid' locs=['New York City', 'Remote (US)'] kept 1075/1075
-[why-hidden:amit-arora] classified 2000 hidden jobs (of 11215 total dropped)
+[why-hidden:amit-arora] classified 2000 hidden jobs (of 11218 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/amit-arora.html
 [diag:ishika-arora] loaded profile, targetCompanies len=0, first=None
 [skills-profile:ishika-arora] ? · 0 keywords
-[velocity] 130 actively-scaling companies (3+ senior roles in 30d)
-[why-hidden:ishika-arora] classified 2000 hidden jobs (of 11215 total dropped)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
+[why-hidden:ishika-arora] classified 2000 hidden jobs (of 11218 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/ishika-arora.html
 [diag:radhika-kalra] loaded profile, targetCompanies len=0, first=None
 [skills-profile:radhika-kalra] ? · 0 keywords
-[velocity] 130 actively-scaling companies (3+ senior roles in 30d)
-[why-hidden:radhika-kalra] classified 2000 hidden jobs (of 11215 total dropped)
+[velocity] 131 actively-scaling companies (3+ senior roles in 30d)
+[why-hidden:radhika-kalra] classified 2000 hidden jobs (of 11218 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/radhika-kalra.html
