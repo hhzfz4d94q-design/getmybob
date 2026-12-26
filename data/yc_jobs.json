@@ -1,25 +1,25 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-25T11:16:21.311305+00:00",
+    "scrapedAt": "2026-12-26T10:46:13.183340+00:00",
     "count": 30,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
-    {
-      "id": "https://www.workatastartup.com/jobs/30657",
-      "title": "Mason",
-      "company": "Mason is the fastest way to take smart devices from idea to end user",
-      "url": "https://www.workatastartup.com/jobs/30657",
-      "location": "Full Stack Software Engineer",
-      "posted_at": "",
-      "description": ""
-    },
     {
       "id": "https://www.workatastartup.com/jobs/13302",
       "title": "Mason",
       "company": "Mason is the fastest way to take smart devices from idea to end user",
       "url": "https://www.workatastartup.com/jobs/13302",
       "location": "Software Engineer - Backend",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/30657",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/30657",
+      "location": "Full Stack Software Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -51,20 +51,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/126272",
-      "title": "Verdun",
-      "company": "The world's most advanced security monitoring service",
-      "url": "https://www.workatastartup.com/jobs/126272",
-      "location": "Founding Computer Vision Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/128648",
       "title": "Verdun",
       "company": "The world's most advanced security monitoring service",
       "url": "https://www.workatastartup.com/jobs/128648",
       "location": "Backend Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/126272",
+      "title": "Verdun",
+      "company": "The world's most advanced security monitoring service",
+      "url": "https://www.workatastartup.com/jobs/126272",
+      "location": "Founding Computer Vision Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -96,20 +96,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123906",
-      "title": "ProvenMetal",
-      "company": "AI-native electronics manufacturing for the American industrial base",
-      "url": "https://www.workatastartup.com/jobs/123906",
-      "location": "Founding Engineer, Manufacturing Automation",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/123905",
       "title": "ProvenMetal",
       "company": "AI-native electronics manufacturing for the American industrial base",
       "url": "https://www.workatastartup.com/jobs/123905",
       "location": "Head of Manufacturing",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/123906",
+      "title": "ProvenMetal",
+      "company": "AI-native electronics manufacturing for the American industrial base",
+      "url": "https://www.workatastartup.com/jobs/123906",
+      "location": "Founding Engineer, Manufacturing Automation",
       "posted_at": "",
       "description": ""
     },
@@ -132,20 +132,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106942",
+      "id": "https://www.workatastartup.com/jobs/106941",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106942",
-      "location": "Software Engineering Intern",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/120399",
-      "title": "Ooak Data",
-      "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/120399",
-      "location": "Lead ML Engineer",
+      "url": "https://www.workatastartup.com/jobs/106941",
+      "location": "Machine Learning Researcher",
       "posted_at": "",
       "description": ""
     },
@@ -159,6 +150,15 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/118682",
+      "title": "Ooak Data",
+      "company": "We turn company data into training data",
+      "url": "https://www.workatastartup.com/jobs/118682",
+      "location": "Lead Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/111820",
       "title": "COACH",
       "company": "The AI Coach for in person sales reps.",
@@ -168,20 +168,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/130133",
-      "title": "Pango",
-      "company": "Agentic OS for e-commerce operations",
-      "url": "https://www.workatastartup.com/jobs/130133",
-      "location": "Summer Internship 2027 (Software Development)",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/112412",
       "title": "Pango",
       "company": "Agentic OS for e-commerce operations",
       "url": "https://www.workatastartup.com/jobs/112412",
       "location": "Founding Engineer (Full-stack)",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/130133",
+      "title": "Pango",
+      "company": "Agentic OS for e-commerce operations",
+      "url": "https://www.workatastartup.com/jobs/130133",
+      "location": "Summer Internship 2027 (Software Development)",
       "posted_at": "",
       "description": ""
     },
