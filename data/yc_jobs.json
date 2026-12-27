@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-26T10:46:13.183340+00:00",
+    "scrapedAt": "2026-12-27T10:53:53.229468+00:00",
     "count": 30,
     "source": "workatastartup.com via Playwright"
   },
@@ -42,29 +42,29 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/131061",
+      "title": "Jinko",
+      "company": "Travel Search & Booking Infrastructure for AI agents",
+      "url": "https://www.workatastartup.com/jobs/131061",
+      "location": "Founding Data Scientist",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/131060",
+      "title": "Jinko",
+      "company": "Travel Search & Booking Infrastructure for AI agents",
+      "url": "https://www.workatastartup.com/jobs/131060",
+      "location": "Founding Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/111785",
       "title": "Volaren",
       "company": "Personal agent for retail investors",
       "url": "https://www.workatastartup.com/jobs/111785",
       "location": "Software Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/128648",
-      "title": "Verdun",
-      "company": "The world's most advanced security monitoring service",
-      "url": "https://www.workatastartup.com/jobs/128648",
-      "location": "Backend Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/126272",
-      "title": "Verdun",
-      "company": "The world's most advanced security monitoring service",
-      "url": "https://www.workatastartup.com/jobs/126272",
-      "location": "Founding Computer Vision Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -114,11 +114,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120831",
-      "title": "LATO",
-      "company": "Predict how market participants behave",
-      "url": "https://www.workatastartup.com/jobs/120831",
-      "location": "Founding Member of Technical Staff, Engineering & Product",
+      "id": "https://www.workatastartup.com/jobs/106941",
+      "title": "Rational",
+      "company": "First Zero-human Accounting Firm",
+      "url": "https://www.workatastartup.com/jobs/106941",
+      "location": "Machine Learning Researcher",
       "posted_at": "",
       "description": ""
     },
@@ -132,11 +132,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106941",
-      "title": "Rational",
-      "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106941",
-      "location": "Machine Learning Researcher",
+      "id": "https://www.workatastartup.com/jobs/120399",
+      "title": "Ooak Data",
+      "company": "We turn company data into training data",
+      "url": "https://www.workatastartup.com/jobs/120399",
+      "location": "Lead ML Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -146,15 +146,6 @@
       "company": "We turn company data into training data",
       "url": "https://www.workatastartup.com/jobs/123830",
       "location": "Senior DevOps Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/118682",
-      "title": "Ooak Data",
-      "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/118682",
-      "location": "Lead Software Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -213,20 +204,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/100468",
-      "title": "CharacterQuilt",
-      "company": "Computer use agents to deploy enterprise marketing campaigns",
-      "url": "https://www.workatastartup.com/jobs/100468",
-      "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/100470",
       "title": "CharacterQuilt",
       "company": "Computer use agents to deploy enterprise marketing campaigns",
       "url": "https://www.workatastartup.com/jobs/100470",
       "location": "Member of Technical Staff, Agent Systems",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/100468",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100468",
+      "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
       "posted_at": "",
       "description": ""
     },
@@ -262,16 +253,25 @@
       "title": "Reason",
       "company": "Reason is world's most effective agent on cost per task",
       "url": "https://www.workatastartup.com/jobs/124464",
-      "location": "Member of Technical Staff, Evals",
+      "location": "Harness hillclimber (Member of Technical Staff)",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/124226",
-      "title": "Reason",
-      "company": "Reason is world's most effective agent on cost per task",
-      "url": "https://www.workatastartup.com/jobs/124226",
-      "location": "Member of Technical Staff, Infrastructure",
+      "id": "https://www.workatastartup.com/jobs/125712",
+      "title": "Lab0",
+      "company": "AI accelerators for enterprise ERP implementations",
+      "url": "https://www.workatastartup.com/jobs/125712",
+      "location": "Implementation Engineer: Enterprise ERPs (Oracle, SAP, Dynamics, Salesforce, ServiceNow)",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/125711",
+      "title": "Lab0",
+      "company": "AI accelerators for enterprise ERP implementations",
+      "url": "https://www.workatastartup.com/jobs/125711",
+      "location": "Member of Technical Staff: AI agents for ERP implementation",
       "posted_at": "",
       "description": ""
     }
