@@ -1,25 +1,25 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-27T10:53:53.229468+00:00",
-    "count": 30,
+    "scrapedAt": "2026-12-28T12:43:49.157143+00:00",
+    "count": 29,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
-    {
-      "id": "https://www.workatastartup.com/jobs/13302",
-      "title": "Mason",
-      "company": "Mason is the fastest way to take smart devices from idea to end user",
-      "url": "https://www.workatastartup.com/jobs/13302",
-      "location": "Software Engineer - Backend",
-      "posted_at": "",
-      "description": ""
-    },
     {
       "id": "https://www.workatastartup.com/jobs/30657",
       "title": "Mason",
       "company": "Mason is the fastest way to take smart devices from idea to end user",
       "url": "https://www.workatastartup.com/jobs/30657",
       "location": "Full Stack Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/13302",
+      "title": "Mason",
+      "company": "Mason is the fastest way to take smart devices from idea to end user",
+      "url": "https://www.workatastartup.com/jobs/13302",
+      "location": "Software Engineer - Backend",
       "posted_at": "",
       "description": ""
     },
@@ -42,20 +42,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/131061",
-      "title": "Jinko",
-      "company": "Travel Search & Booking Infrastructure for AI agents",
-      "url": "https://www.workatastartup.com/jobs/131061",
-      "location": "Founding Data Scientist",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/131060",
       "title": "Jinko",
       "company": "Travel Search & Booking Infrastructure for AI agents",
       "url": "https://www.workatastartup.com/jobs/131060",
       "location": "Founding Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/131061",
+      "title": "Jinko",
+      "company": "Travel Search & Booking Infrastructure for AI agents",
+      "url": "https://www.workatastartup.com/jobs/131061",
+      "location": "Founding Data Scientist",
       "posted_at": "",
       "description": ""
     },
@@ -114,29 +114,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106941",
+      "id": "https://www.workatastartup.com/jobs/106942",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106941",
-      "location": "Machine Learning Researcher",
+      "url": "https://www.workatastartup.com/jobs/106942",
+      "location": "Software Engineering Intern",
       "posted_at": "",
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106944",
+      "id": "https://www.workatastartup.com/jobs/106940",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106944",
-      "location": "Applied AI",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/120399",
-      "title": "Ooak Data",
-      "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/120399",
-      "location": "Lead ML Engineer",
+      "url": "https://www.workatastartup.com/jobs/106940",
+      "location": "Forward-Deployed Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -150,6 +141,15 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/99220",
+      "title": "Ooak Data",
+      "company": "We turn company data into training data",
+      "url": "https://www.workatastartup.com/jobs/99220",
+      "location": "Senior Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/111820",
       "title": "COACH",
       "company": "The AI Coach for in person sales reps.",
@@ -159,20 +159,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/112412",
-      "title": "Pango",
-      "company": "Agentic OS for e-commerce operations",
-      "url": "https://www.workatastartup.com/jobs/112412",
-      "location": "Founding Engineer (Full-stack)",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/130133",
       "title": "Pango",
       "company": "Agentic OS for e-commerce operations",
       "url": "https://www.workatastartup.com/jobs/130133",
       "location": "Summer Internship 2027 (Software Development)",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/112412",
+      "title": "Pango",
+      "company": "Agentic OS for e-commerce operations",
+      "url": "https://www.workatastartup.com/jobs/112412",
+      "location": "Founding Engineer (Full-stack)",
       "posted_at": "",
       "description": ""
     },
@@ -204,6 +204,15 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/100468",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100468",
+      "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/100470",
       "title": "CharacterQuilt",
       "company": "Computer use agents to deploy enterprise marketing campaigns",
@@ -213,11 +222,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/100468",
-      "title": "CharacterQuilt",
-      "company": "Computer use agents to deploy enterprise marketing campaigns",
-      "url": "https://www.workatastartup.com/jobs/100468",
-      "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
+      "id": "https://www.workatastartup.com/jobs/132247",
+      "title": "Arzana",
+      "company": "Adaptive AI built for manufacturers",
+      "url": "https://www.workatastartup.com/jobs/132247",
+      "location": "Forward Deployed Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -254,24 +263,6 @@
       "company": "Reason is world's most effective agent on cost per task",
       "url": "https://www.workatastartup.com/jobs/124464",
       "location": "Harness hillclimber (Member of Technical Staff)",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/125712",
-      "title": "Lab0",
-      "company": "AI accelerators for enterprise ERP implementations",
-      "url": "https://www.workatastartup.com/jobs/125712",
-      "location": "Implementation Engineer: Enterprise ERPs (Oracle, SAP, Dynamics, Salesforce, ServiceNow)",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/125711",
-      "title": "Lab0",
-      "company": "AI accelerators for enterprise ERP implementations",
-      "url": "https://www.workatastartup.com/jobs/125711",
-      "location": "Member of Technical Staff: AI agents for ERP implementation",
       "posted_at": "",
       "description": ""
     }
