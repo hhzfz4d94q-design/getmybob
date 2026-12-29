@@ -7,7 +7,7 @@
       "atsHint": "greenhouse"
     },
     {
-      "name": "Ramp",
+      "name": "Carta",
       "industry": "fintech",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
@@ -22,16 +22,10 @@
       "name": "Plaid",
       "industry": "fintech",
       "fundingStage": "series-d",
-      "atsHint": "greenhouse"
+      "atsHint": "workday"
     },
     {
       "name": "Chime",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Carta",
       "industry": "fintech",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
@@ -49,37 +43,49 @@
       "atsHint": "greenhouse"
     },
     {
-      "name": "Better.com",
+      "name": "Marqeta",
       "industry": "fintech",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Blend Labs",
+      "name": "Blend",
       "industry": "fintech",
       "fundingStage": "series-d",
-      "atsHint": "workday"
+      "atsHint": "greenhouse"
     },
     {
-      "name": "Fundbox",
+      "name": "Figure",
       "industry": "fintech",
       "fundingStage": "series-c",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Clearbanc",
-      "industry": "fintech",
-      "fundingStage": "series-c",
-      "atsHint": "lever"
+      "name": "Anchorage Digital",
+      "industry": "capital markets",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
     },
     {
-      "name": "Melio",
+      "name": "Alloy",
       "industry": "fintech",
-      "fundingStage": "series-d",
+      "fundingStage": "series-c",
       "atsHint": "greenhouse"
     },
     {
       "name": "Unit",
+      "industry": "fintech",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Lithic",
+      "industry": "fintech",
+      "fundingStage": "series-c",
+      "atsHint": "ashby"
+    },
+    {
+      "name": "Treasury Prime",
       "industry": "fintech",
       "fundingStage": "series-c",
       "atsHint": "lever"
@@ -91,169 +97,25 @@
       "atsHint": "lever"
     },
     {
-      "name": "Column",
-      "industry": "commercial banking",
-      "fundingStage": "series-b",
-      "atsHint": "ashby"
-    },
-    {
-      "name": "Treasury Prime",
-      "industry": "fintech",
-      "fundingStage": "series-c",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Atomic",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Alloy",
-      "industry": "fintech",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Sardine",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "ashby"
-    },
-    {
-      "name": "Inscribe",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Sentilink",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Socure",
+      "name": "Ramp",
       "industry": "fintech",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Prove Identity",
+      "name": "Deel",
       "industry": "fintech",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Orca Security",
+      "name": "Navan",
       "industry": "fintech",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Stilt",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Cobalt",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "OpenFin",
-      "industry": "capital markets",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Broadridge Financial Solutions",
-      "industry": "capital markets",
       "fundingStage": "series-d",
       "atsHint": "workday"
     },
     {
-      "name": "Arcesium",
-      "industry": "capital markets",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Clearwater Analytics",
-      "industry": "capital markets",
-      "fundingStage": "series-d",
-      "atsHint": "workday"
-    },
-    {
-      "name": "Droit",
-      "industry": "capital markets",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Txvia",
-      "industry": "capital markets",
-      "fundingStage": "series-b",
-      "atsHint": "unknown"
-    },
-    {
-      "name": "Ellevest",
-      "industry": "fintech",
-      "fundingStage": "series-c",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Betterment",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Wealthfront",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "M1 Finance",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Acorns",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Stash",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Dave",
-      "industry": "fintech",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Current",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Greenlight Financial Technology",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Nerdwallet",
+      "name": "Rippling",
       "industry": "fintech",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
@@ -265,159 +127,141 @@
       "atsHint": "greenhouse"
     },
     {
+      "name": "Clearco",
+      "industry": "fintech",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Stash",
+      "industry": "fintech",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "M1 Finance",
+      "industry": "capital markets",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Public.com",
+      "industry": "capital markets",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Titan",
+      "industry": "capital markets",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Composer",
+      "industry": "capital markets",
+      "fundingStage": "series-a",
+      "atsHint": "ashby"
+    },
+    {
+      "name": "Alpaca",
+      "industry": "capital markets",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "CAIS",
+      "industry": "capital markets",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "iCapital",
+      "industry": "capital markets",
+      "fundingStage": "series-d",
+      "atsHint": "workday"
+    },
+    {
+      "name": "Pontera",
+      "industry": "capital markets",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Arch",
+      "industry": "capital markets",
+      "fundingStage": "series-b",
+      "atsHint": "ashby"
+    },
+    {
+      "name": "Orca Security",
+      "industry": "fintech",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
       "name": "Nuvei",
       "industry": "fintech",
       "fundingStage": "series-c",
       "atsHint": "workday"
     },
     {
-      "name": "Checkout.com",
+      "name": "Payoneer",
       "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Marqeta",
-      "industry": "fintech",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Tabapay",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Parafin",
-      "industry": "fintech",
-      "fundingStage": "series-c",
-      "atsHint": "ashby"
-    },
-    {
-      "name": "Privy",
-      "industry": "fintech",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Healthie",
-      "industry": "digital health",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Cityblock Health",
-      "industry": "consumer health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Nomi Health",
-      "industry": "consumer health",
-      "fundingStage": "series-c",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Hims & Hers",
-      "industry": "consumer health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Ro",
-      "industry": "consumer health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Thirty Madison",
-      "industry": "consumer health",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Calibrate",
-      "industry": "consumer health",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Noom",
-      "industry": "consumer health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Brightline",
-      "industry": "digital health",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Spring Health",
-      "industry": "digital health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Lyra Health",
-      "industry": "digital health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Ginger",
-      "industry": "digital health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Cerebral",
-      "industry": "digital health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Headway",
-      "industry": "digital health",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Alma",
-      "industry": "digital health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Quartet Health",
-      "industry": "digital health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Nomad Health",
-      "industry": "digital health",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Wheel",
-      "industry": "digital health",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Privia Health",
-      "industry": "health information technology",
       "fundingStage": "series-d",
       "atsHint": "workday"
     },
     {
-      "name": "Interwell Health",
+      "name": "Melio",
+      "industry": "fintech",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Pipe",
+      "industry": "fintech",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Capchase",
+      "industry": "fintech",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Arc",
+      "industry": "fintech",
+      "fundingStage": "series-b",
+      "atsHint": "ashby"
+    },
+    {
+      "name": "Healtheon",
+      "industry": "health information technology",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Commure",
       "industry": "health information technology",
       "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Medallion",
+      "industry": "health information technology",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Ribbon Health",
+      "industry": "health information technology",
+      "fundingStage": "series-c",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Particle Health",
+      "industry": "health information technology",
+      "fundingStage": "series-b",
       "atsHint": "lever"
     },
     {
@@ -427,70 +271,34 @@
       "atsHint": "greenhouse"
     },
     {
-      "name": "Health Catalyst",
-      "industry": "health information technology",
-      "fundingStage": "series-d",
-      "atsHint": "workday"
-    },
-    {
-      "name": "Arcadia",
-      "industry": "health information technology",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Datavant",
-      "industry": "health information technology",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Ribbon Health",
-      "industry": "health information technology",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Particle Health",
-      "industry": "health information technology",
-      "fundingStage": "series-b",
-      "atsHint": "ashby"
-    },
-    {
-      "name": "Redox",
-      "industry": "health information technology",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Commure",
-      "industry": "health information technology",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
       "name": "Olive AI",
       "industry": "health information technology",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Notable Health",
-      "industry": "health information technology",
+      "name": "Health Catalyst",
+      "industry": "clinical informatics",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Arcadia",
+      "industry": "clinical informatics",
       "fundingStage": "series-c",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Clearsense",
-      "industry": "health information technology",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
+      "name": "Datavant",
+      "industry": "clinical informatics",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
     },
     {
-      "name": "Verana Health",
+      "name": "Veeva Systems",
       "industry": "clinical research",
       "fundingStage": "series-d",
-      "atsHint": "greenhouse"
+      "atsHint": "workday"
     },
     {
       "name": "Medable",
@@ -505,10 +313,10 @@
       "atsHint": "workday"
     },
     {
-      "name": "Clario",
+      "name": "Lokavant",
       "industry": "clinical research",
-      "fundingStage": "series-d",
-      "atsHint": "workday"
+      "fundingStage": "series-b",
+      "atsHint": "lever"
     },
     {
       "name": "Unlearn.AI",
@@ -517,46 +325,106 @@
       "atsHint": "lever"
     },
     {
-      "name": "Koneksa Health",
-      "industry": "clinical research",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "ObvioHealth",
-      "industry": "clinical research",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
-    },
-    {
-      "name": "PrognomIQ",
-      "industry": "clinical informatics",
-      "fundingStage": "series-b",
-      "atsHint": "ashby"
-    },
-    {
-      "name": "Tempus AI",
-      "industry": "clinical informatics",
+      "name": "Hims & Hers",
+      "industry": "consumer health",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Flatiron Health",
-      "industry": "clinical informatics",
+      "name": "Noom",
+      "industry": "consumer health",
       "fundingStage": "series-d",
       "atsHint": "greenhouse"
     },
     {
-      "name": "Nference",
-      "industry": "clinical informatics",
+      "name": "Calibrate",
+      "industry": "consumer health",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Ro",
+      "industry": "consumer health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Thirty Madison",
+      "industry": "consumer health",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Alto Pharmacy",
+      "industry": "consumer health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Brightside Health",
+      "industry": "digital health",
       "fundingStage": "series-c",
       "atsHint": "lever"
     },
     {
-      "name": "Syntropy",
-      "industry": "clinical informatics",
-      "fundingStage": "series-b",
-      "atsHint": "lever"
+      "name": "Spring Health",
+      "industry": "digital health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Lyra Health",
+      "industry": "digital health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Headway",
+      "industry": "digital health",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Alma",
+      "industry": "digital health",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Cerebral",
+      "industry": "digital health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Transcarent",
+      "industry": "digital health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Accolade",
+      "industry": "digital health",
+      "fundingStage": "series-d",
+      "atsHint": "workday"
+    },
+    {
+      "name": "Included Health",
+      "industry": "digital health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Cityblock Health",
+      "industry": "digital health",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Nuvation Bio",
+      "industry": "clinical research",
+      "fundingStage": "series-c",
+      "atsHint": "workday"
     },
     {
       "name": "Komodo Health",
@@ -565,79 +433,37 @@
       "atsHint": "greenhouse"
     },
     {
-      "name": "TriNetX",
-      "industry": "clinical informatics",
+      "name": "Benchling",
+      "industry": "clinical research",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Palantir",
+      "industry": "consulting",
+      "fundingStage": "series-d",
+      "atsHint": "workday"
+    },
+    {
+      "name": "Gartner Digital Markets",
+      "industry": "financial services consulting",
+      "fundingStage": "series-d",
+      "atsHint": "workday"
+    },
+    {
+      "name": "Pave",
+      "industry": "fintech",
       "fundingStage": "series-c",
       "atsHint": "lever"
     },
     {
-      "name": "Lightpath",
-      "industry": "financial services consulting",
+      "name": "Pulley",
+      "industry": "fintech",
       "fundingStage": "series-b",
-      "atsHint": "lever"
+      "atsHint": "ashby"
     },
     {
-      "name": "Credibly",
-      "industry": "financial services consulting",
-      "fundingStage": "series-c",
-      "atsHint": "lever"
-    },
-    {
-      "name": "Lendio",
-      "industry": "financial services consulting",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Nav Technologies",
-      "industry": "financial services consulting",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Vise",
-      "industry": "capital markets",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Altruist",
-      "industry": "capital markets",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Apex Fintech Solutions",
-      "industry": "capital markets",
-      "fundingStage": "series-d",
-      "atsHint": "workday"
-    },
-    {
-      "name": "CAIS",
-      "industry": "capital markets",
-      "fundingStage": "series-d",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "iCapital Network",
-      "industry": "capital markets",
-      "fundingStage": "series-d",
-      "atsHint": "workday"
-    },
-    {
-      "name": "Orion Advisor Solutions",
-      "industry": "capital markets",
-      "fundingStage": "series-d",
-      "atsHint": "workday"
-    },
-    {
-      "name": "Pontera",
-      "industry": "capital markets",
-      "fundingStage": "series-c",
-      "atsHint": "greenhouse"
-    },
-    {
-      "name": "Skience",
+      "name": "Percent",
       "industry": "capital markets",
       "fundingStage": "series-b",
       "atsHint": "lever"
@@ -655,16 +481,94 @@
       "atsHint": "greenhouse"
     },
     {
-      "name": "Percent",
+      "name": "Fundrise",
       "industry": "capital markets",
+      "fundingStage": "series-c",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Betterment",
+      "industry": "capital markets",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Wealthfront",
+      "industry": "capital markets",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Clearbit",
+      "industry": "fintech",
       "fundingStage": "series-b",
       "atsHint": "lever"
     },
     {
-      "name": "Cadence",
-      "industry": "capital markets",
+      "name": "Modern Treasury",
+      "industry": "fintech",
+      "fundingStage": "series-c",
+      "atsHint": "ashby"
+    },
+    {
+      "name": "Column",
+      "industry": "commercial banking",
       "fundingStage": "series-b",
       "atsHint": "ashby"
+    },
+    {
+      "name": "Grasshopper Bank",
+      "industry": "commercial banking",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Mercury",
+      "industry": "commercial banking",
+      "fundingStage": "series-c",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Bluevine",
+      "industry": "commercial banking",
+      "fundingStage": "series-d",
+      "atsHint": "greenhouse"
+    },
+    {
+      "name": "Novo",
+      "industry": "commercial banking",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Relay Financial",
+      "industry": "commercial banking",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Nearside",
+      "industry": "commercial banking",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Lili",
+      "industry": "commercial banking",
+      "fundingStage": "series-b",
+      "atsHint": "lever"
+    },
+    {
+      "name": "Folio Financial",
+      "industry": "capital markets",
+      "fundingStage": "series-c",
+      "atsHint": "unknown"
+    },
+    {
+      "name": "Acrisure",
+      "industry": "financial services consulting",
+      "fundingStage": "series-d",
+      "atsHint": "workday"
     }
   ],
   "vcFirms": [
@@ -693,5 +597,5 @@
     "fintech",
     "health information technology"
   ],
-  "analyzedAt": "2026-11-24T18:45:27.285Z"
+  "analyzedAt": "2026-12-29T15:41:17.996Z"
 }
