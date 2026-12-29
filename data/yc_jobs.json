@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-28T12:43:49.157143+00:00",
+    "scrapedAt": "2026-12-29T11:54:57.840753+00:00",
     "count": 29,
     "source": "workatastartup.com via Playwright"
   },
@@ -42,20 +42,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/131060",
-      "title": "Jinko",
-      "company": "Travel Search & Booking Infrastructure for AI agents",
-      "url": "https://www.workatastartup.com/jobs/131060",
-      "location": "Founding Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/131061",
       "title": "Jinko",
       "company": "Travel Search & Booking Infrastructure for AI agents",
       "url": "https://www.workatastartup.com/jobs/131061",
       "location": "Founding Data Scientist",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/131060",
+      "title": "Jinko",
+      "company": "Travel Search & Booking Infrastructure for AI agents",
+      "url": "https://www.workatastartup.com/jobs/131060",
+      "location": "Founding Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -96,20 +96,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/123905",
-      "title": "ProvenMetal",
-      "company": "AI-native electronics manufacturing for the American industrial base",
-      "url": "https://www.workatastartup.com/jobs/123905",
-      "location": "Head of Manufacturing",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/123906",
-      "title": "ProvenMetal",
-      "company": "AI-native electronics manufacturing for the American industrial base",
-      "url": "https://www.workatastartup.com/jobs/123906",
-      "location": "Founding Engineer, Manufacturing Automation",
+      "id": "https://www.workatastartup.com/jobs/106944",
+      "title": "Rational",
+      "company": "First Zero-human Accounting Firm",
+      "url": "https://www.workatastartup.com/jobs/106944",
+      "location": "Applied AI",
       "posted_at": "",
       "description": ""
     },
@@ -123,20 +114,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106940",
-      "title": "Rational",
-      "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106940",
-      "location": "Forward-Deployed Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
-      "id": "https://www.workatastartup.com/jobs/123830",
+      "id": "https://www.workatastartup.com/jobs/99221",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/123830",
-      "location": "Senior DevOps Engineer",
+      "url": "https://www.workatastartup.com/jobs/99221",
+      "location": "Senior Data Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -240,15 +222,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120475",
-      "title": "Armature",
-      "company": "We get your product picked by coding agents.",
-      "url": "https://www.workatastartup.com/jobs/120475",
-      "location": "Founding Engineer, Applied AI Research",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/120474",
       "title": "Armature",
       "company": "We get your product picked by coding agents.",
@@ -258,11 +231,38 @@
       "description": ""
     },
     {
+      "id": "https://www.workatastartup.com/jobs/120475",
+      "title": "Armature",
+      "company": "We get your product picked by coding agents.",
+      "url": "https://www.workatastartup.com/jobs/120475",
+      "location": "Founding Engineer, Applied AI Research",
+      "posted_at": "",
+      "description": ""
+    },
+    {
       "id": "https://www.workatastartup.com/jobs/124464",
       "title": "Reason",
       "company": "Reason is world's most effective agent on cost per task",
       "url": "https://www.workatastartup.com/jobs/124464",
       "location": "Harness hillclimber (Member of Technical Staff)",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/125711",
+      "title": "Lab0",
+      "company": "AI accelerators for enterprise ERP implementations",
+      "url": "https://www.workatastartup.com/jobs/125711",
+      "location": "Member of Technical Staff: AI agents for ERP implementation",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/125712",
+      "title": "Lab0",
+      "company": "AI accelerators for enterprise ERP implementations",
+      "url": "https://www.workatastartup.com/jobs/125712",
+      "location": "Implementation Engineer: Enterprise ERPs (Oracle, SAP, Dynamics, Salesforce, ServiceNow)",
       "posted_at": "",
       "description": ""
     }
