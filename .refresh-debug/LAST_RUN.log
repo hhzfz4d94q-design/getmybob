@@ -142,7 +142,7 @@
   [130/470] ?: 283 jobs
   [131/470] ?: 75 jobs
   [132/470] ?: 54 jobs
-  [133/470] ?: 214 jobs
+  [133/470] ?: 199 jobs
   [134/470] ?: 194 jobs
   [135/470] ?: 60 jobs
   [136/470] ?: 211 jobs
@@ -438,7 +438,7 @@
   [426/470] pelago: 11 jobs
   [427/470] twochairs: 40 jobs
   [428/470] careacademy: 0 jobs (slug may be invalid)
-  [429/470] caregiver: 13 jobs
+  [429/470] caregiver: 8 jobs
   [430/470] smilecdr: 0 jobs (slug may be invalid)
   [431/470] galaxy: 2 jobs
   [432/470] vetsource: 0 jobs (slug may be invalid)
@@ -817,19 +817,19 @@
   [8/223] American Express: 0 jobs (slug may be invalid)
   [9/223] BlackRock: 0 jobs (slug may be invalid)
   [10/223] Charles Schwab: 0 jobs (slug may be invalid)
-  [11/223] TD Bank: 0 jobs (slug may be invalid)
+  [11/223] TD Bank: 20 jobs
   [12/223] BMO Financial Group: 0 jobs (slug may be invalid)
   [13/223] Truist: 0 jobs (slug may be invalid)
   [14/223] PNC: 0 jobs (slug may be invalid)
-  [15/223] US Bank: 20 jobs
-  [16/223] MUFG Americas: 0 jobs (slug may be invalid)
+  [15/223] US Bank: 0 jobs (slug may be invalid)
+  [16/223] MUFG Americas: 20 jobs
   [17/223] Mizuho Americas: 0 jobs (slug may be invalid)
-  [18/223] Flagstar Bank: 40 jobs
-  [19/223] S&P Global: 40 jobs
+  [18/223] Flagstar Bank: 0 jobs (slug may be invalid)
+  [19/223] S&P Global: 0 jobs (slug may be invalid)
   [20/223] Protiviti: 0 jobs (slug may be invalid)
   [21/223] FIS Global: 0 jobs (slug may be invalid)
   [22/223] Fiserv: 0 jobs (slug may be invalid)
-  [23/223] Regions Financial: 20 jobs
+  [23/223] Regions Financial: 0 jobs (slug may be invalid)
   [24/223] UnitedHealth Group: 0 jobs (slug may be invalid)
   [25/223] Elevance Health: 0 jobs (slug may be invalid)
   [26/223] Humana: 0 jobs (slug may be invalid)
@@ -981,7 +981,7 @@
   [172/223] Cotiviti: 0 jobs (slug may be invalid)
   [173/223] Availity: 0 jobs (slug may be invalid)
   [174/223] GE HealthCare: 0 jobs (slug may be invalid)
-  [175/223] ResMed: 20 jobs
+  [175/223] ResMed: 0 jobs (slug may be invalid)
   [176/223] Hologic: 0 jobs (slug may be invalid)
   [177/223] Edwards Lifesciences: 0 jobs (slug may be invalid)
   [178/223] Healthfirst: 0 jobs (slug may be invalid)
@@ -1323,7 +1323,7 @@
   [1/1] Remote OK feed: 100 jobs
 
 [yc] 1 companies
-  [1/1] YC Work at a Startup: 28 jobs
+  [1/1] YC Work at a Startup: 29 jobs
 
 [hn_hiring] 1 companies
   [1/1] HN Who is Hiring: 189 jobs
@@ -1334,34 +1334,34 @@
 [himss] 1 companies
   [1/1] HIMSS Career Center: 0 jobs (slug may be invalid)
 
-Totals: {'greenhouse': 8764, 'lever': 765, 'ashby': 1295, 'workday': 340, 'workable': 4, 'smartrecruiters': 6, 'wellfound': 107, 'remoteok': 100, 'yc': 28, 'hn_hiring': 189}
-Failures: 1056 (companies returned no data — likely bad slugs)
+Totals: {'greenhouse': 8744, 'lever': 765, 'ashby': 1295, 'workday': 240, 'workable': 4, 'smartrecruiters': 6, 'wellfound': 107, 'remoteok': 100, 'yc': 29, 'hn_hiring': 189}
+Failures: 1059 (companies returned no data — likely bad slugs)
 [users] loaded 4 from Worker
 
 [multi-user] generating dashboards for 4 users
 [diag:geetu] loaded profile, targetCompanies len=23, first={'name': 'Veeva Systems', 'atsHint': 'workday', 'atsUrl': 'https://veeva.wd1.myworkdayjobs.com/veeva_careers', 'why': 'Cloud SaaS leader in life sciences with constant demand for senior product and transformation leaders who bridge pharma and technology'}
 [skills-profile:geetu] Senior digital transformation and product leader at the intersection of healthcare and technology · 65 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[location-remote:geetu] filter pref='hybrid' locs=['New York City', 'New Jersey', 'Remote (US)'] kept 2654/2654
-[why-hidden:geetu] classified 2000 hidden jobs (of 11226 total dropped)
+[velocity] 132 actively-scaling companies (3+ senior roles in 30d)
+[location-remote:geetu] filter pref='hybrid' locs=['New York City', 'New Jersey', 'Remote (US)'] kept 2639/2639
+[why-hidden:geetu] classified 2000 hidden jobs (of 11106 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/geetu.html
 [diag:amit-arora] loaded profile, targetCompanies len=25, first={'name': 'Webster Bank', 'atsHint': 'workday', 'atsUrl': 'https://websterbank.wd1.myworkdayjobs.com/WebsterBankCareers', 'why': "Super-regional commercial bank with active GRC and digital transformation hiring at the SVP/MD level, directly aligned to Amit's IDB Bank and Bank Leumi profile."}
 [skills-profile:amit-arora] Senior technology and GRC executive specializing in digital transformation, risk management, and M&A integration within banking and capital markets · 13 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[location-remote:amit-arora] filter pref='hybrid' locs=['New York City', 'Remote (US)'] kept 1089/1089
-[why-hidden:amit-arora] classified 2000 hidden jobs (of 11226 total dropped)
+[velocity] 132 actively-scaling companies (3+ senior roles in 30d)
+[location-remote:amit-arora] filter pref='hybrid' locs=['New York City', 'Remote (US)'] kept 1102/1102
+[why-hidden:amit-arora] classified 2000 hidden jobs (of 11106 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/amit-arora.html
 [diag:ishika-arora] loaded profile, targetCompanies len=0, first=None
 [skills-profile:ishika-arora] ? · 0 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[why-hidden:ishika-arora] classified 2000 hidden jobs (of 11226 total dropped)
+[velocity] 132 actively-scaling companies (3+ senior roles in 30d)
+[why-hidden:ishika-arora] classified 2000 hidden jobs (of 11106 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/ishika-arora.html
 [diag:radhika-kalra] loaded profile, targetCompanies len=0, first=None
 [skills-profile:radhika-kalra] ? · 0 keywords
-[velocity] 133 actively-scaling companies (3+ senior roles in 30d)
-[why-hidden:radhika-kalra] classified 2000 hidden jobs (of 11226 total dropped)
+[velocity] 132 actively-scaling companies (3+ senior roles in 30d)
+[why-hidden:radhika-kalra] classified 2000 hidden jobs (of 11106 total dropped)
 
 Dashboard written: /home/runner/work/getmybob/getmybob/radhika-kalra.html
