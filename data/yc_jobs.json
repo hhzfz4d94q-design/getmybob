@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "scrapedAt": "2026-12-31T11:49:28.155524+00:00",
-    "count": 28,
+    "scrapedAt": "2027-01-01T12:01:42.893676+00:00",
+    "count": 29,
     "source": "workatastartup.com via Playwright"
   },
   "jobs": [
@@ -29,6 +29,24 @@
       "company": "AI-powered contract management",
       "url": "https://www.workatastartup.com/jobs/60110",
       "location": "Senior Software Engineer, AI",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/129902",
+      "title": "Before Health",
+      "company": "Building the last wearable you'll ever need.",
+      "url": "https://www.workatastartup.com/jobs/129902",
+      "location": "Founding Software Engineer",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/134192",
+      "title": "Before Health",
+      "company": "Building the last wearable you'll ever need.",
+      "url": "https://www.workatastartup.com/jobs/134192",
+      "location": "Founding Hardware Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -69,20 +87,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/126054",
-      "title": "Epsilab",
-      "company": "Long horizon reinforcement learning environments from real-life data",
-      "url": "https://www.workatastartup.com/jobs/126054",
-      "location": "Member of Technical Staff, Software Engineer",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/121224",
       "title": "Epsilab",
       "company": "Long horizon reinforcement learning environments from real-life data",
       "url": "https://www.workatastartup.com/jobs/121224",
       "location": "Member of Technical Staff, Research Engineer (Reinforcement Learning)",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/126054",
+      "title": "Epsilab",
+      "company": "Long horizon reinforcement learning environments from real-life data",
+      "url": "https://www.workatastartup.com/jobs/126054",
+      "location": "Member of Technical Staff, Software Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -105,20 +123,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/106944",
-      "title": "Rational",
-      "company": "First Zero-human Accounting Firm",
-      "url": "https://www.workatastartup.com/jobs/106944",
-      "location": "Applied AI",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/106941",
       "title": "Rational",
       "company": "First Zero-human Accounting Firm",
       "url": "https://www.workatastartup.com/jobs/106941",
       "location": "Machine Learning Researcher",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/106944",
+      "title": "Rational",
+      "company": "First Zero-human Accounting Firm",
+      "url": "https://www.workatastartup.com/jobs/106944",
+      "location": "Applied AI",
       "posted_at": "",
       "description": ""
     },
@@ -132,11 +150,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/99221",
+      "id": "https://www.workatastartup.com/jobs/99220",
       "title": "Ooak Data",
       "company": "We turn company data into training data",
-      "url": "https://www.workatastartup.com/jobs/99221",
-      "location": "Senior Data Engineer",
+      "url": "https://www.workatastartup.com/jobs/99220",
+      "location": "Senior Software Engineer",
       "posted_at": "",
       "description": ""
     },
@@ -195,20 +213,20 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/100470",
-      "title": "CharacterQuilt",
-      "company": "Computer use agents to deploy enterprise marketing campaigns",
-      "url": "https://www.workatastartup.com/jobs/100470",
-      "location": "Member of Technical Staff, Agent Systems",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/100468",
       "title": "CharacterQuilt",
       "company": "Computer use agents to deploy enterprise marketing campaigns",
       "url": "https://www.workatastartup.com/jobs/100468",
       "location": "Member of Technical Staff, Agent Infrastructure and Reliability",
+      "posted_at": "",
+      "description": ""
+    },
+    {
+      "id": "https://www.workatastartup.com/jobs/100470",
+      "title": "CharacterQuilt",
+      "company": "Computer use agents to deploy enterprise marketing campaigns",
+      "url": "https://www.workatastartup.com/jobs/100470",
+      "location": "Member of Technical Staff, Agent Systems",
       "posted_at": "",
       "description": ""
     },
@@ -231,15 +249,6 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/120475",
-      "title": "Armature",
-      "company": "We get your product picked by coding agents.",
-      "url": "https://www.workatastartup.com/jobs/120475",
-      "location": "Founding Engineer, Applied AI Research",
-      "posted_at": "",
-      "description": ""
-    },
-    {
       "id": "https://www.workatastartup.com/jobs/120474",
       "title": "Armature",
       "company": "We get your product picked by coding agents.",
@@ -249,11 +258,11 @@
       "description": ""
     },
     {
-      "id": "https://www.workatastartup.com/jobs/124464",
-      "title": "Reason",
-      "company": "Reason is world's most effective agent on cost per task",
-      "url": "https://www.workatastartup.com/jobs/124464",
-      "location": "Harness hillclimber (Member of Technical Staff)",
+      "id": "https://www.workatastartup.com/jobs/120475",
+      "title": "Armature",
+      "company": "We get your product picked by coding agents.",
+      "url": "https://www.workatastartup.com/jobs/120475",
+      "location": "Founding Engineer, Applied AI Research",
       "posted_at": "",
       "description": ""
     }
