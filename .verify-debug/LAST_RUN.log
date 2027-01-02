@@ -26,7 +26,8 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] vatic-health              ← Vatic Health
   ✗ DEAD [greenhouse] iodinesoftware            ← Iodine Software
   ✗ DEAD [greenhouse] augmedix                  ← Augmedix
-  ...progress: 50/443 valid=18 dead=27 skipped=5
+  ✗ DEAD [lever     ] hyro.ai                   ← Hyro
+  ...progress: 50/443 valid=18 dead=28 skipped=4
   ✗ DEAD [greenhouse] olive-ai                  ← Olive AI
   ✗ DEAD [greenhouse] innovaccer                ← Innovaccer
   ✗ DEAD [greenhouse] arcadia.io                ← Arcadia
@@ -56,7 +57,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] heal                      ← Heal
   ✗ DEAD [greenhouse] doctorondemand            ← Doctor on Demand
   ✗ DEAD [greenhouse] khealth                   ← K Health
-  ...progress: 100/443 valid=29 dead=56 skipped=15
+  ...progress: 100/443 valid=29 dead=57 skipped=14
   ✗ DEAD [greenhouse] kaiahealth                ← Kaia Health
   ✗ DEAD [greenhouse] vidahealth                ← Vida Health
   ✗ DEAD [greenhouse] virtahealth               ← Virta Health
@@ -83,7 +84,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] aetion                    ← Aetion
   ✗ DEAD [greenhouse] apixio                    ← Apixio
   ✗ DEAD [greenhouse] cleardata                 ← ClearDATA
-  ...progress: 150/443 valid=47 dead=82 skipped=21
+  ...progress: 150/443 valid=47 dead=83 skipped=20
   ✗ DEAD [ashby     ] hippocratic               ← Hippocratic AI
   ✗ DEAD [lever     ] forgehealth               ← Forge Health
   ✗ DEAD [greenhouse] wellth                    ← Wellth
@@ -118,7 +119,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] drchrono                  ← DrChrono
   ✗ DEAD [lever     ] patientping               ← PatientPing
   ✗ DEAD [lever     ] healthgorilla             ← Health Gorilla
-  ...progress: 200/443 valid=62 dead=116 skipped=22
+  ...progress: 200/443 valid=63 dead=117 skipped=20
   ✗ DEAD [greenhouse] bamboohealth              ← Bamboo Health
   ✗ DEAD [lever     ] 1uphealth                 ← 1upHealth
   ✗ DEAD [lever     ] protenus                  ← Protenus
@@ -160,7 +161,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] laseraway                 ← LaserAway
   ✗ DEAD [ashby     ] nexhealth                 ← NexHealth
   ✗ DEAD [greenhouse] prescryptive              ← Prescryptive
-  ...progress: 250/443 valid=71 dead=157 skipped=22
+  ...progress: 250/443 valid=72 dead=158 skipped=20
   ✗ DEAD [lever     ] superhuman                ← Superhuman
   ✗ DEAD [greenhouse] rxbenefits                ← RxBenefits
   ✗ DEAD [ashby     ] cleerly                   ← Cleerly
@@ -175,6 +176,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] cleo                      ← Cleo
   ✗ DEAD [ashby     ] bicyclehealth             ← Bicycle Health
   ✗ DEAD [greenhouse] eleanorhealth             ← Eleanor Health
+  ✗ DEAD [greenhouse] bouldercare               ← Boulder Care
   ✗ DEAD [lever     ] brightsidehealth          ← Brightside Health
   ✗ DEAD [greenhouse] pointclickcare            ← PointClickCare
   ✗ DEAD [greenhouse] matrixcare                ← MatrixCare
@@ -191,7 +193,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [greenhouse] altasciences              ← Altasciences
   ✗ DEAD [lever     ] stellar                   ← Stellar Dental
   ✗ DEAD [lever     ] springfertility           ← Spring Fertility
-  ...progress: 300/443 valid=91 dead=187 skipped=22
+  ...progress: 300/443 valid=91 dead=189 skipped=20
   ✗ DEAD [greenhouse] winfertility              ← WIN Fertility
   ✗ DEAD [ashby     ] twentyeighthealth         ← Twentyeight Health
   ✗ DEAD [ashby     ] workithealth              ← Workit Health
@@ -230,7 +232,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] seniorly                  ← Seniorly
   ✗ DEAD [lever     ] medly                     ← Medly Pharmacy
   ✗ DEAD [lever     ] kalderos                  ← Kalderos
-  ...progress: 350/443 valid=103 dead=225 skipped=22
+  ...progress: 350/443 valid=103 dead=227 skipped=20
   ✗ DEAD [lever     ] scriptdrop                ← ScriptDrop
   ✗ DEAD [ashby     ] lynxhealth                ← Lynx Health
   ✗ DEAD [greenhouse] ribbonhealth              ← Ribbon Health
@@ -260,7 +262,7 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [ashby     ] navinaai                  ← Navina
   ✗ DEAD [ashby     ] videa                     ← VideaHealth
   ✗ DEAD [greenhouse] leantaas                  ← LeanTaaS
-  ...progress: 400/443 valid=124 dead=254 skipped=22
+  ...progress: 400/443 valid=124 dead=256 skipped=20
   ✗ DEAD [greenhouse] laudio                    ← Laudio
   ✗ DEAD [greenhouse] carrumhealth              ← Carrum Health
   ✗ DEAD [greenhouse] lanterncare               ← Lantern Care
@@ -287,23 +289,25 @@ Probing 443 healthtech entries against ATS APIs...
   ✗ DEAD [lever     ] pager                     ← Pager
   ✗ DEAD [greenhouse] forrester                 ← Forrester
 
-Probe done — valid:141 dead:279 skipped:23
+Probe done — valid:141 dead:281 skipped:21
 
-Asking Claude for correct slugs for 279 dead entries...
+Asking Claude for correct slugs for 281 dead entries...
   batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
-  batch 1/7: 0 fixes
+  batch 1/8: 0 fixes
   batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
-  batch 2/7: 0 fixes
+  batch 2/8: 0 fixes
   batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
-  batch 3/7: 0 fixes
+  batch 3/8: 0 fixes
   batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
-  batch 4/7: 0 fixes
+  batch 4/8: 0 fixes
   batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
-  batch 5/7: 0 fixes
+  batch 5/8: 0 fixes
   batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
-  batch 6/7: 0 fixes
-  batch of 39 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
-  batch 7/7: 0 fixes
+  batch 6/8: 0 fixes
+  batch of 40 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 7/8: 0 fixes
+  batch of 1 failed (HTTPError: HTTP Error 404: Not Found) — skipping batch
+  batch 8/8: 0 fixes
 Claude returned 0 fix entries total
 
 DONE — fixed 0 slugs, 0 marked suspectSlug (Claude unsure)
