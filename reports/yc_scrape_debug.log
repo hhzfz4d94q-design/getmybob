@@ -1138,3 +1138,8 @@
 [2027-01-01T12:01:42.637617+00:00] DOM scrape: found 60 candidate anchors
 [2027-01-01T12:01:42.893596+00:00] scraped 29 jobs total
 [2027-01-01T12:01:42.894211+00:00] wrote data/yc_jobs.json
+[2027-01-02T11:00:23.878359+00:00] navigating to workatastartup.com/jobs
+[2027-01-02T11:00:29.208206+00:00] falling back to DOM scrape
+[2027-01-02T11:00:35.237607+00:00] DOM scrape: found 60 candidate anchors
+[2027-01-02T11:00:35.398960+00:00] scraped 29 jobs total
+[2027-01-02T11:00:35.399511+00:00] wrote data/yc_jobs.json
